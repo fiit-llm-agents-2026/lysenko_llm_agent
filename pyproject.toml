@@ -22,6 +22,8 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "agentevals>=0.0.9",
+    "openevals>=0.2.5",
     "pytest>=9.2.0",
 ]
 

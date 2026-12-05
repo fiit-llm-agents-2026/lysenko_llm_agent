@@ -230,7 +230,7 @@ def profile_extractor():
 
 @dynamic_prompt
 def desk_prompt(request) -> str:
-    parts = [system_prompt()]
+    parts = [request.system_message.text]
     store = request.runtime.store
     if store is not None:
         parts.append(MEMORY_RULES)
@@ -292,13 +292,15 @@ def sqlite_checkpointer(path: str = "assistant.db") -> SqliteSaver:
     return SqliteSaver(sqlite3.connect(path, check_same_thread=False))
 
 
-def build_agent(checkpointer=None, summarization: bool = True, store=None, approvals=None):
+def build_agent(checkpointer=None, summarization: bool = True, store=None, approvals=None,
+                *, model=None, prompt_override: str | None = None):
     prompt = [desk_prompt] if summarization or store is not None else []
     fold = [make_summarize(cheap_model())] if summarization else []
     guest = [patch_profile] if store is not None else []
     guard = [HumanInTheLoopMiddleware(interrupt_on=approvals)] if approvals else []
     tools = TOOLS + (MEMORY_TOOLS if store is not None else [])
-    return create_agent(cheap_model(), tools, system_prompt=system_prompt(),
+    return create_agent(model if model is not None else cheap_model(), tools,
+                        system_prompt=system_prompt() if prompt_override is None else prompt_override,
                         checkpointer=checkpointer, store=store,
                         middleware=[log_tool_call, *prompt, *fold, *guest, *guard])
 

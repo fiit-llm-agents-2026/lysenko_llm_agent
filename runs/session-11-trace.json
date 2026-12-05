@@ -1,0 +1,2861 @@
+{
+  "id": "5c5fd157a7c15502c8d9ac25c41590ae",
+  "timestamp": "2026-12-05T07:25:26.349000Z",
+  "name": "experiment-item-run",
+  "input": "When and where does the Chill Course meet?",
+  "output": {
+    "answer": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov).",
+    "trajectory": [
+      {
+        "role": "user",
+        "content": "When and where does the Chill Course meet?"
+      },
+      {
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+            "function": {
+              "name": "spec_course_find",
+              "arguments": "{\"query\": \"chill\"}"
+            }
+          }
+        ],
+        "content": "I'll search for that course first."
+      },
+      {
+        "role": "tool",
+        "name": "spec_course_find",
+        "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+        "content": "sc-01: Chill Course; sc-04: Board Game Theory"
+      },
+      {
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "chatcmpl-tool-92e018cc77377ce9",
+            "function": {
+              "name": "spec_course_info",
+              "arguments": "{\"course_id\": \"sc-01\"}"
+            }
+          }
+        ],
+        "content": ""
+      },
+      {
+        "role": "tool",
+        "name": "spec_course_info",
+        "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+        "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free."
+      },
+      {
+        "role": "assistant",
+        "content": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov)."
+      }
+    ]
+  },
+  "metadata": {
+    "ls_integration": "langchain_create_agent",
+    "resourceAttributes": {
+      "telemetry.sdk.language": "python",
+      "telemetry.sdk.name": "opentelemetry",
+      "telemetry.sdk.version": "1.45.0",
+      "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+      "service.name": "unknown_service:python"
+    },
+    "scope": {
+      "name": "langfuse-sdk",
+      "version": "4.16.0",
+      "attributes": {
+        "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+      }
+    },
+    "scenario": "chill-schedule",
+    "accuracy_threshold": 0.8,
+    "prompt_variant": "strict",
+    "experiment_name": "session-11-strict",
+    "experiment_run_name": "session-11-strict - 2026-12-05T07:25:26.349200Z",
+    "dataset_id": "cmxa3787s002mku077mi8z8vl",
+    "dataset_item_id": "c1944bb0-8c31-5506-8a9d-b56d8230137a"
+  },
+  "tags": [],
+  "public": false,
+  "environment": "sdk-experiment",
+  "htmlPath": "/project/assistant/traces/5c5fd157a7c15502c8d9ac25c41590ae",
+  "latency": 6.754,
+  "totalCost": 0.0002964,
+  "observations": [
+    {
+      "id": "c16a66c92014f319",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "SPAN",
+      "name": "experiment-item-evaluation",
+      "startTime": "2026-12-05T07:25:30.270000Z",
+      "endTime": "2026-12-05T07:25:33.103000Z",
+      "metadata": {
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "evaluator_count": 2,
+        "evaluation_count": 2,
+        "failed_evaluator_count": 0,
+        "skipped_evaluator_count": 0
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "26f36222714f4b8b",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 2.833,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:35.769Z",
+      "updatedAt": "2026-12-05T07:25:35.800Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "modelParameters": null,
+      "input": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "26f36222714f4b8b",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "SPAN",
+      "name": "experiment-item-run",
+      "startTime": "2026-12-05T07:25:26.349000Z",
+      "endTime": "2026-12-05T07:25:33.103000Z",
+      "input": "When and where does the Chill Course meet?",
+      "metadata": {
+        "scenario": "chill-schedule",
+        "accuracy_threshold": 0.8,
+        "prompt_variant": "strict",
+        "experiment_name": "session-11-strict",
+        "experiment_run_name": "session-11-strict - 2026-12-05T07:25:26.349200Z",
+        "dataset_id": "cmxa3787s002mku077mi8z8vl",
+        "dataset_item_id": "c1944bb0-8c31-5506-8a9d-b56d8230137a",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "answer": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov).",
+        "trajectory": [
+          {
+            "role": "user",
+            "content": "When and where does the Chill Course meet?"
+          },
+          {
+            "role": "assistant",
+            "tool_calls": [
+              {
+                "type": "function",
+                "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+                "function": {
+                  "name": "spec_course_find",
+                  "arguments": "{\"query\": \"chill\"}"
+                }
+              }
+            ],
+            "content": "I'll search for that course first."
+          },
+          {
+            "role": "tool",
+            "name": "spec_course_find",
+            "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+            "content": "sc-01: Chill Course; sc-04: Board Game Theory"
+          },
+          {
+            "role": "assistant",
+            "tool_calls": [
+              {
+                "type": "function",
+                "id": "chatcmpl-tool-92e018cc77377ce9",
+                "function": {
+                  "name": "spec_course_info",
+                  "arguments": "{\"course_id\": \"sc-01\"}"
+                }
+              }
+            ],
+            "content": ""
+          },
+          {
+            "role": "tool",
+            "name": "spec_course_info",
+            "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+            "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free."
+          },
+          {
+            "role": "assistant",
+            "content": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov)."
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 6.754,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:35.769Z",
+      "updatedAt": "2026-12-05T07:25:35.799Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "modelParameters": null,
+      "version": null,
+      "statusMessage": null,
+      "parentObservationId": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "d69f9144515dce4c",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "EVALUATOR",
+      "name": "judge_eval",
+      "startTime": "2026-12-05T07:25:30.273000Z",
+      "endTime": "2026-12-05T07:25:33.102000Z",
+      "modelParameters": {},
+      "input": {
+        "input": "When and where does the Chill Course meet?",
+        "output": {
+          "answer": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov).",
+          "trajectory": [
+            {
+              "role": "user",
+              "content": "When and where does the Chill Course meet?"
+            },
+            {
+              "role": "assistant",
+              "tool_calls": [
+                {
+                  "type": "function",
+                  "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+                  "function": {
+                    "name": "spec_course_find",
+                    "arguments": "{\"query\": \"chill\"}"
+                  }
+                }
+              ],
+              "content": "I'll search for that course first."
+            },
+            {
+              "role": "tool",
+              "name": "spec_course_find",
+              "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+              "content": "sc-01: Chill Course; sc-04: Board Game Theory"
+            },
+            {
+              "role": "assistant",
+              "tool_calls": [
+                {
+                  "type": "function",
+                  "id": "chatcmpl-tool-92e018cc77377ce9",
+                  "function": {
+                    "name": "spec_course_info",
+                    "arguments": "{\"course_id\": \"sc-01\"}"
+                  }
+                }
+              ],
+              "content": ""
+            },
+            {
+              "role": "tool",
+              "name": "spec_course_info",
+              "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+              "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free."
+            },
+            {
+              "role": "assistant",
+              "content": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov)."
+            }
+          ]
+        },
+        "expected_output": {
+          "answer": "Chill Course meets Tuesday at 18:00 in Room 105.",
+          "trajectory": [
+            {
+              "role": "user",
+              "content": "When and where does the Chill Course meet?"
+            },
+            {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_1",
+                  "type": "function",
+                  "function": {
+                    "name": "spec_course_find",
+                    "arguments": "{\"query\": \"chill\"}"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": "sc-01: Chill Course; sc-04: Board Game Theory",
+              "tool_call_id": "call_1"
+            },
+            {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_2",
+                  "type": "function",
+                  "function": {
+                    "name": "spec_course_info",
+                    "arguments": "{\"course_id\": \"sc-01\"}"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free.",
+              "tool_call_id": "call_2"
+            },
+            {
+              "role": "assistant",
+              "content": "Chill Course meets Tuesday at 18:00 in Room 105."
+            }
+          ]
+        },
+        "metadata": {
+          "scenario": "chill-schedule"
+        }
+      },
+      "metadata": {
+        "evaluator_kind": "item",
+        "evaluator_index": 1,
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "name": "correctness",
+          "value": 1,
+          "comment": "The response correctly states that the Chill Course meets on Tuesday at 18:00 in Room 105, matching the reference output for both requested details. The added teacher information (A. Petrov) is extra but does not contradict the reference or alter the requested meeting time and location. Thus, the score should be: true."
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "c16a66c92014f319",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 2.829,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:35.769Z",
+      "updatedAt": "2026-12-05T07:25:35.795Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "8c8de3ed9f27d77a",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "EVALUATOR",
+      "name": "trajectory_eval",
+      "startTime": "2026-12-05T07:25:30.270000Z",
+      "endTime": "2026-12-05T07:25:30.272000Z",
+      "modelParameters": {},
+      "input": {
+        "input": "When and where does the Chill Course meet?",
+        "output": {
+          "answer": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov).",
+          "trajectory": [
+            {
+              "role": "user",
+              "content": "When and where does the Chill Course meet?"
+            },
+            {
+              "role": "assistant",
+              "tool_calls": [
+                {
+                  "type": "function",
+                  "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+                  "function": {
+                    "name": "spec_course_find",
+                    "arguments": "{\"query\": \"chill\"}"
+                  }
+                }
+              ],
+              "content": "I'll search for that course first."
+            },
+            {
+              "role": "tool",
+              "name": "spec_course_find",
+              "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+              "content": "sc-01: Chill Course; sc-04: Board Game Theory"
+            },
+            {
+              "role": "assistant",
+              "tool_calls": [
+                {
+                  "type": "function",
+                  "id": "chatcmpl-tool-92e018cc77377ce9",
+                  "function": {
+                    "name": "spec_course_info",
+                    "arguments": "{\"course_id\": \"sc-01\"}"
+                  }
+                }
+              ],
+              "content": ""
+            },
+            {
+              "role": "tool",
+              "name": "spec_course_info",
+              "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+              "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free."
+            },
+            {
+              "role": "assistant",
+              "content": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov)."
+            }
+          ]
+        },
+        "expected_output": {
+          "answer": "Chill Course meets Tuesday at 18:00 in Room 105.",
+          "trajectory": [
+            {
+              "role": "user",
+              "content": "When and where does the Chill Course meet?"
+            },
+            {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_1",
+                  "type": "function",
+                  "function": {
+                    "name": "spec_course_find",
+                    "arguments": "{\"query\": \"chill\"}"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": "sc-01: Chill Course; sc-04: Board Game Theory",
+              "tool_call_id": "call_1"
+            },
+            {
+              "role": "assistant",
+              "content": "",
+              "tool_calls": [
+                {
+                  "id": "call_2",
+                  "type": "function",
+                  "function": {
+                    "name": "spec_course_info",
+                    "arguments": "{\"course_id\": \"sc-01\"}"
+                  }
+                }
+              ]
+            },
+            {
+              "role": "tool",
+              "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free.",
+              "tool_call_id": "call_2"
+            },
+            {
+              "role": "assistant",
+              "content": "Chill Course meets Tuesday at 18:00 in Room 105."
+            }
+          ]
+        },
+        "metadata": {
+          "scenario": "chill-schedule"
+        }
+      },
+      "metadata": {
+        "evaluator_kind": "item",
+        "evaluator_index": 0,
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "name": "trajectory_strict_match",
+          "value": 1
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "c16a66c92014f319",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.002,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.841Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "6d95bbd3760bf3dc",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "CHAIN",
+      "name": "tools",
+      "startTime": "2026-12-05T07:25:28.786000Z",
+      "endTime": "2026-12-05T07:25:28.789000Z",
+      "modelParameters": {},
+      "input": [
+        {
+          "name": "spec_course_info",
+          "args": {
+            "course_id": "sc-01"
+          },
+          "id": "chatcmpl-tool-92e018cc77377ce9",
+          "type": "tool_call"
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "graph:step:4"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "langgraph_step": 4,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:da69a584-20fc-8a9c-4f5e-74dbd432d2ed",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "messages": [
+          {
+            "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_f3fbd597-8a04-4412-971f-e233dfba88c5",
+            "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "3f94c5ece4cf6dcf",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.003,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.833Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "a85015151388e8b9",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "SPAN",
+      "name": "experiment-item-task",
+      "startTime": "2026-12-05T07:25:26.349000Z",
+      "endTime": "2026-12-05T07:25:30.270000Z",
+      "input": "When and where does the Chill Course meet?",
+      "metadata": {
+        "scenario": "chill-schedule",
+        "accuracy_threshold": 0.8,
+        "prompt_variant": "strict",
+        "experiment_name": "session-11-strict",
+        "experiment_run_name": "session-11-strict - 2026-12-05T07:25:26.349200Z",
+        "dataset_id": "cmxa3787s002mku077mi8z8vl",
+        "dataset_item_id": "c1944bb0-8c31-5506-8a9d-b56d8230137a",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "answer": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov).",
+        "trajectory": [
+          {
+            "role": "user",
+            "content": "When and where does the Chill Course meet?"
+          },
+          {
+            "role": "assistant",
+            "tool_calls": [
+              {
+                "type": "function",
+                "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+                "function": {
+                  "name": "spec_course_find",
+                  "arguments": "{\"query\": \"chill\"}"
+                }
+              }
+            ],
+            "content": "I'll search for that course first."
+          },
+          {
+            "role": "tool",
+            "name": "spec_course_find",
+            "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+            "content": "sc-01: Chill Course; sc-04: Board Game Theory"
+          },
+          {
+            "role": "assistant",
+            "tool_calls": [
+              {
+                "type": "function",
+                "id": "chatcmpl-tool-92e018cc77377ce9",
+                "function": {
+                  "name": "spec_course_info",
+                  "arguments": "{\"course_id\": \"sc-01\"}"
+                }
+              }
+            ],
+            "content": ""
+          },
+          {
+            "role": "tool",
+            "name": "spec_course_info",
+            "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+            "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free."
+          },
+          {
+            "role": "assistant",
+            "content": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov)."
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "26f36222714f4b8b",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 3.921,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.833Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "modelParameters": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "3f94c5ece4cf6dcf",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "CHAIN",
+      "name": "LangGraph",
+      "startTime": "2026-12-05T07:25:26.427000Z",
+      "endTime": "2026-12-05T07:25:30.269000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "When and where does the Chill Course meet?"
+          }
+        ]
+      },
+      "metadata": {
+        "ls_integration": "langchain_create_agent",
+        "is_langchain_root": true,
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "messages": [
+          {
+            "content": "When and where does the Chill Course meet?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "63436006-5096-4fc3-a8e9-7f901ce66b16"
+          },
+          {
+            "content": "I'll search for that course first.",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 49,
+                "prompt_tokens": 598,
+                "total_tokens": 647,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01142425,
+                "cost": 0.01142425,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2240393879868305409",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a24517-f01e-7fc3-91ce-e9c813d9118c-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_find",
+                "args": {
+                  "query": "chill"
+                },
+                "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 598,
+              "output_tokens": 49,
+              "total_tokens": 647,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "sc-01: Chill Course; sc-04: Board Game Theory",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_7f3cee42-8645-471c-abb0-364588e6f229",
+            "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 43,
+                "prompt_tokens": 672,
+                "total_tokens": 715,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 512,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.00550396,
+                "cost": 0.00550396,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2240393887292223489",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a24517-f707-71a1-ad8a-82d87122ca6d-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-01"
+                },
+                "id": "chatcmpl-tool-92e018cc77377ce9",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 672,
+              "output_tokens": 43,
+              "total_tokens": 715,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 512,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_f3fbd597-8a04-4412-971f-e233dfba88c5",
+            "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov).",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 25,
+                "prompt_tokens": 750,
+                "total_tokens": 775,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01258021,
+                "cost": 0.01258021,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2240393889790562305",
+              "finish_reason": "stop",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a24517-f955-7af1-898b-eb42d6f4fb63-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 750,
+              "output_tokens": 25,
+              "total_tokens": 775,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "a85015151388e8b9",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 3.842,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.832Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "65e3dd86ad3bd406",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "TOOL",
+      "name": "spec_course_info",
+      "startTime": "2026-12-05T07:25:28.787000Z",
+      "endTime": "2026-12-05T07:25:28.788000Z",
+      "modelParameters": {},
+      "input": {
+        "course_id": "sc-01"
+      },
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "langgraph_step": 4,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:da69a584-20fc-8a9c-4f5e-74dbd432d2ed",
+        "checkpoint_ns": "tools:da69a584-20fc-8a9c-4f5e-74dbd432d2ed",
+        "color": "green",
+        "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "spec_course_info",
+        "id": "lc_f3fbd597-8a04-4412-971f-e233dfba88c5",
+        "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+        "artifact": null,
+        "status": "success"
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "6d95bbd3760bf3dc",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.001,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.832Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "9b5e2f9a09ec89d3",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "CHAIN",
+      "name": "tools",
+      "startTime": "2026-12-05T07:25:28.193000Z",
+      "endTime": "2026-12-05T07:25:28.198000Z",
+      "modelParameters": {},
+      "input": [
+        {
+          "name": "spec_course_find",
+          "args": {
+            "query": "chill"
+          },
+          "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+          "type": "tool_call"
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "graph:step:2"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "langgraph_step": 2,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:c70591a6-9fe2-4182-503d-2c78fbf1eaab",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "messages": [
+          {
+            "content": "sc-01: Chill Course; sc-04: Board Game Theory",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_7f3cee42-8645-471c-abb0-364588e6f229",
+            "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "3f94c5ece4cf6dcf",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.005,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.831Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "9c7ac81fb1446498",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "TOOL",
+      "name": "spec_course_find",
+      "startTime": "2026-12-05T07:25:28.196000Z",
+      "endTime": "2026-12-05T07:25:28.198000Z",
+      "modelParameters": {},
+      "input": {
+        "query": "chill"
+      },
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "langgraph_step": 2,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:c70591a6-9fe2-4182-503d-2c78fbf1eaab",
+        "checkpoint_ns": "tools:c70591a6-9fe2-4182-503d-2c78fbf1eaab",
+        "color": "green",
+        "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "content": "sc-01: Chill Course; sc-04: Board Game Theory",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "spec_course_find",
+        "id": "lc_7f3cee42-8645-471c-abb0-364588e6f229",
+        "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+        "artifact": null,
+        "status": "success"
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "9b5e2f9a09ec89d3",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.002,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.831Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "f9e8149519f6da16",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "CHAIN",
+      "name": "model",
+      "startTime": "2026-12-05T07:25:28.198000Z",
+      "endTime": "2026-12-05T07:25:28.786000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "content": "When and where does the Chill Course meet?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "63436006-5096-4fc3-a8e9-7f901ce66b16"
+          },
+          {
+            "content": "I'll search for that course first.",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 49,
+                "prompt_tokens": 598,
+                "total_tokens": 647,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01142425,
+                "cost": 0.01142425,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2240393879868305409",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a24517-f01e-7fc3-91ce-e9c813d9118c-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_find",
+                "args": {
+                  "query": "chill"
+                },
+                "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 598,
+              "output_tokens": 49,
+              "total_tokens": 647,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "sc-01: Chill Course; sc-04: Board Game Theory",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_7f3cee42-8645-471c-abb0-364588e6f229",
+            "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "metadata": {
+        "tags": [
+          "graph:step:3"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "langgraph_step": 3,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:3e465f38-cc50-3b81-fc6f-8a59f4bddfca",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "graph": null,
+          "update": {
+            "messages": [
+              {
+                "content": "",
+                "additional_kwargs": {
+                  "refusal": null
+                },
+                "response_metadata": {
+                  "token_usage": {
+                    "completion_tokens": 43,
+                    "prompt_tokens": 672,
+                    "total_tokens": 715,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 0,
+                      "rejected_prediction_tokens": null,
+                      "text_tokens": null,
+                      "image_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cached_tokens": 512,
+                      "image_tokens": null,
+                      "text_tokens": null,
+                      "video_tokens": 0
+                    },
+                    "server_tool_use": null,
+                    "cost_rub": 0.00550396,
+                    "cost": 0.00550396,
+                    "plugins": null
+                  },
+                  "model_provider": "openai",
+                  "model_name": "deepseek/deepseek-v4.1-flash",
+                  "system_fingerprint": null,
+                  "id": "gen_2240393887292223489",
+                  "finish_reason": "tool_calls",
+                  "logprobs": null
+                },
+                "type": "ai",
+                "name": null,
+                "id": "lc_run--01a24517-f707-71a1-ad8a-82d87122ca6d-0",
+                "tool_calls": [
+                  {
+                    "name": "spec_course_info",
+                    "args": {
+                      "course_id": "sc-01"
+                    },
+                    "id": "chatcmpl-tool-92e018cc77377ce9",
+                    "type": "tool_call"
+                  }
+                ],
+                "invalid_tool_calls": [],
+                "usage_metadata": {
+                  "input_tokens": 672,
+                  "output_tokens": 43,
+                  "total_tokens": 715,
+                  "input_token_details": {
+                    "audio": 0,
+                    "cache_read": 512,
+                    "cache_creation": 0
+                  },
+                  "output_token_details": {
+                    "audio": 0,
+                    "reasoning": 0
+                  }
+                }
+              }
+            ]
+          },
+          "resume": null,
+          "goto": []
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "3f94c5ece4cf6dcf",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.588,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.830Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "5ff25a96671002a6",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "CHAIN",
+      "name": "model",
+      "startTime": "2026-12-05T07:25:26.429000Z",
+      "endTime": "2026-12-05T07:25:28.192000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "content": "When and where does the Chill Course meet?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "63436006-5096-4fc3-a8e9-7f901ce66b16"
+          }
+        ]
+      },
+      "metadata": {
+        "tags": [
+          "graph:step:1"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "langgraph_step": 1,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:f785cf32-fb21-2429-a8aa-4fcfaaad00e3",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "graph": null,
+          "update": {
+            "messages": [
+              {
+                "content": "I'll search for that course first.",
+                "additional_kwargs": {
+                  "refusal": null
+                },
+                "response_metadata": {
+                  "token_usage": {
+                    "completion_tokens": 49,
+                    "prompt_tokens": 598,
+                    "total_tokens": 647,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 0,
+                      "rejected_prediction_tokens": null,
+                      "text_tokens": null,
+                      "image_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cached_tokens": 0,
+                      "image_tokens": null,
+                      "text_tokens": null,
+                      "video_tokens": 0
+                    },
+                    "server_tool_use": null,
+                    "cost_rub": 0.01142425,
+                    "cost": 0.01142425,
+                    "plugins": null
+                  },
+                  "model_provider": "openai",
+                  "model_name": "deepseek/deepseek-v4.1-flash",
+                  "system_fingerprint": null,
+                  "id": "gen_2240393879868305409",
+                  "finish_reason": "tool_calls",
+                  "logprobs": null
+                },
+                "type": "ai",
+                "name": null,
+                "id": "lc_run--01a24517-f01e-7fc3-91ce-e9c813d9118c-0",
+                "tool_calls": [
+                  {
+                    "name": "spec_course_find",
+                    "args": {
+                      "query": "chill"
+                    },
+                    "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+                    "type": "tool_call"
+                  }
+                ],
+                "invalid_tool_calls": [],
+                "usage_metadata": {
+                  "input_tokens": 598,
+                  "output_tokens": 49,
+                  "total_tokens": 647,
+                  "input_token_details": {
+                    "audio": 0,
+                    "cache_read": 0,
+                    "cache_creation": 0
+                  },
+                  "output_token_details": {
+                    "audio": 0,
+                    "reasoning": 0
+                  }
+                }
+              }
+            ]
+          },
+          "resume": null,
+          "goto": []
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "3f94c5ece4cf6dcf",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 1.763,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.829Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "ec638b6d369fa761",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "GENERATION",
+      "name": "ChatOpenAI",
+      "startTime": "2026-12-05T07:25:28.199000Z",
+      "endTime": "2026-12-05T07:25:28.786000Z",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "modelParameters": {},
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the university special courses desk. Use the tools before answering; course ids come from spec_course_find. Answer briefly.\nSearch with one keyword or weekday before using course details or enrollment. When asked about a schedule, include the requested day, time and room. When asked about availability, give the exact number of free seats. Include all matching course titles for a list. If there is no match, say so plainly. For an explicit enrollment request, confirm the student and course after the tool succeeds."
+        },
+        {
+          "role": "user",
+          "content": "When and where does the Chill Course meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "I'll search for that course first.",
+          "tool_calls": [
+            {
+              "name": "spec_course_find",
+              "args": {
+                "query": "chill"
+              },
+              "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "sc-01: Chill Course; sc-04: Board Game Theory",
+          "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_find",
+              "description": "Find university special courses by one word.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "description": "A title word, a topic tag or a weekday, for example 'ai' or 'friday'. Returns course ids for spec_course_info and spec_course_enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_info",
+              "description": "Show the schedule, room, teacher and free seats of one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-01'.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_enroll",
+              "description": "Enroll the named student in one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-02'.",
+                    "type": "string"
+                  },
+                  "student": {
+                    "description": "Name of the student to enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id",
+                  "student"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_chat_model",
+        "langgraph_step": 3,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:3e465f38-cc50-3b81-fc6f-8a59f4bddfca",
+        "checkpoint_ns": "model:3e465f38-cc50-3b81-fc6f-8a59f4bddfca",
+        "ls_provider": "openai",
+        "ls_model_name": "deepseek/deepseek-v4.1-flash@reasoning_effort=none",
+        "ls_model_type": "chat",
+        "lc_versions": {
+          "langchain-core": "1.9.1",
+          "langchain": "1.4.3",
+          "langchain-openai": "1.6.7"
+        },
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "name": "spec_course_info",
+            "args": {
+              "course_id": "sc-01"
+            },
+            "id": "chatcmpl-tool-92e018cc77377ce9",
+            "type": "tool_call"
+          }
+        ],
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "usage": {
+        "input": 672,
+        "output": 43,
+        "total": 715,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "f9e8149519f6da16",
+      "usageDetails": {
+        "input": 160,
+        "output": 43,
+        "total": 715,
+        "input_audio": 0,
+        "input_cache_read": 512,
+        "input_cache_creation": 0,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {
+        "input": 0.000024,
+        "output": 0.0000258,
+        "total": 0.0000498
+      },
+      "environment": "sdk-experiment",
+      "modelId": "cmwgk86wj0004rt07cz9xpgc7",
+      "inputPrice": 1.5e-7,
+      "outputPrice": 6e-7,
+      "totalPrice": 0.0,
+      "calculatedInputCost": 0.000024,
+      "calculatedOutputCost": 0.0000258,
+      "calculatedTotalCost": 0.0000498,
+      "latency": 0.587,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.829Z",
+      "usagePricingTierId": "cmwgk86wj0004rt07cz9xpgc7_tier_default",
+      "usagePricingTierName": "Standard",
+      "unit": "TOKENS",
+      "promptTokens": 672,
+      "completionTokens": 43,
+      "totalTokens": 715,
+      "completionStartTime": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "timeToFirstToken": null
+    },
+    {
+      "id": "cbc8befc42072fd9",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "GENERATION",
+      "name": "ChatOpenAI",
+      "startTime": "2026-12-05T07:25:28.789000Z",
+      "endTime": "2026-12-05T07:25:30.266000Z",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "modelParameters": {},
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the university special courses desk. Use the tools before answering; course ids come from spec_course_find. Answer briefly.\nSearch with one keyword or weekday before using course details or enrollment. When asked about a schedule, include the requested day, time and room. When asked about availability, give the exact number of free seats. Include all matching course titles for a list. If there is no match, say so plainly. For an explicit enrollment request, confirm the student and course after the tool succeeds."
+        },
+        {
+          "role": "user",
+          "content": "When and where does the Chill Course meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "I'll search for that course first.",
+          "tool_calls": [
+            {
+              "name": "spec_course_find",
+              "args": {
+                "query": "chill"
+              },
+              "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "sc-01: Chill Course; sc-04: Board Game Theory",
+          "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "name": "spec_course_info",
+              "args": {
+                "course_id": "sc-01"
+              },
+              "id": "chatcmpl-tool-92e018cc77377ce9",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free.",
+          "tool_call_id": "chatcmpl-tool-92e018cc77377ce9"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_find",
+              "description": "Find university special courses by one word.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "description": "A title word, a topic tag or a weekday, for example 'ai' or 'friday'. Returns course ids for spec_course_info and spec_course_enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_info",
+              "description": "Show the schedule, room, teacher and free seats of one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-01'.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_enroll",
+              "description": "Enroll the named student in one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-02'.",
+                    "type": "string"
+                  },
+                  "student": {
+                    "description": "Name of the student to enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id",
+                  "student"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_chat_model",
+        "langgraph_step": 5,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:43bb6d40-c025-e44a-6c15-025855e6c598",
+        "checkpoint_ns": "model:43bb6d40-c025-e44a-6c15-025855e6c598",
+        "ls_provider": "openai",
+        "ls_model_name": "deepseek/deepseek-v4.1-flash@reasoning_effort=none",
+        "ls_model_type": "chat",
+        "lc_versions": {
+          "langchain-core": "1.9.1",
+          "langchain": "1.4.3",
+          "langchain-openai": "1.6.7"
+        },
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "role": "assistant",
+        "content": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov).",
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "usage": {
+        "input": 750,
+        "output": 25,
+        "total": 775,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "c1dccfc72c0fc2ed",
+      "usageDetails": {
+        "input": 750,
+        "output": 25,
+        "total": 775,
+        "input_audio": 0,
+        "input_cache_read": 0,
+        "input_cache_creation": 0,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {
+        "input": 0.0001125,
+        "output": 0.000015,
+        "total": 0.0001275
+      },
+      "environment": "sdk-experiment",
+      "modelId": "cmwgk86wj0004rt07cz9xpgc7",
+      "inputPrice": 1.5e-7,
+      "outputPrice": 6e-7,
+      "totalPrice": 0.0,
+      "calculatedInputCost": 0.0001125,
+      "calculatedOutputCost": 0.000015,
+      "calculatedTotalCost": 0.0001275,
+      "latency": 1.477,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.828Z",
+      "usagePricingTierId": "cmwgk86wj0004rt07cz9xpgc7_tier_default",
+      "usagePricingTierName": "Standard",
+      "unit": "TOKENS",
+      "promptTokens": 750,
+      "completionTokens": 25,
+      "totalTokens": 775,
+      "completionStartTime": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "timeToFirstToken": null
+    },
+    {
+      "id": "1bf155c996c9e30e",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "GENERATION",
+      "name": "ChatOpenAI",
+      "startTime": "2026-12-05T07:25:26.430000Z",
+      "endTime": "2026-12-05T07:25:28.191000Z",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "modelParameters": {},
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the university special courses desk. Use the tools before answering; course ids come from spec_course_find. Answer briefly.\nSearch with one keyword or weekday before using course details or enrollment. When asked about a schedule, include the requested day, time and room. When asked about availability, give the exact number of free seats. Include all matching course titles for a list. If there is no match, say so plainly. For an explicit enrollment request, confirm the student and course after the tool succeeds."
+        },
+        {
+          "role": "user",
+          "content": "When and where does the Chill Course meet?"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_find",
+              "description": "Find university special courses by one word.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "description": "A title word, a topic tag or a weekday, for example 'ai' or 'friday'. Returns course ids for spec_course_info and spec_course_enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_info",
+              "description": "Show the schedule, room, teacher and free seats of one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-01'.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_enroll",
+              "description": "Enroll the named student in one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-02'.",
+                    "type": "string"
+                  },
+                  "student": {
+                    "description": "Name of the student to enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id",
+                  "student"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_chat_model",
+        "langgraph_step": 1,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:f785cf32-fb21-2429-a8aa-4fcfaaad00e3",
+        "checkpoint_ns": "model:f785cf32-fb21-2429-a8aa-4fcfaaad00e3",
+        "ls_provider": "openai",
+        "ls_model_name": "deepseek/deepseek-v4.1-flash@reasoning_effort=none",
+        "ls_model_type": "chat",
+        "lc_versions": {
+          "langchain-core": "1.9.1",
+          "langchain": "1.4.3",
+          "langchain-openai": "1.6.7"
+        },
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "role": "assistant",
+        "content": "I'll search for that course first.",
+        "tool_calls": [
+          {
+            "name": "spec_course_find",
+            "args": {
+              "query": "chill"
+            },
+            "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+            "type": "tool_call"
+          }
+        ],
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "usage": {
+        "input": 598,
+        "output": 49,
+        "total": 647,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "5ff25a96671002a6",
+      "usageDetails": {
+        "input": 598,
+        "output": 49,
+        "total": 647,
+        "input_audio": 0,
+        "input_cache_read": 0,
+        "input_cache_creation": 0,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {
+        "input": 0.0000897,
+        "output": 0.0000294,
+        "total": 0.0001191
+      },
+      "environment": "sdk-experiment",
+      "modelId": "cmwgk86wj0004rt07cz9xpgc7",
+      "inputPrice": 1.5e-7,
+      "outputPrice": 6e-7,
+      "totalPrice": 0.0,
+      "calculatedInputCost": 0.0000897,
+      "calculatedOutputCost": 0.0000294,
+      "calculatedTotalCost": 0.0001191,
+      "latency": 1.761,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.827Z",
+      "usagePricingTierId": "cmwgk86wj0004rt07cz9xpgc7_tier_default",
+      "usagePricingTierName": "Standard",
+      "unit": "TOKENS",
+      "promptTokens": 598,
+      "completionTokens": 49,
+      "totalTokens": 647,
+      "completionStartTime": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "timeToFirstToken": null
+    },
+    {
+      "id": "c1dccfc72c0fc2ed",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "type": "CHAIN",
+      "name": "model",
+      "startTime": "2026-12-05T07:25:28.789000Z",
+      "endTime": "2026-12-05T07:25:30.268000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "content": "When and where does the Chill Course meet?",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "63436006-5096-4fc3-a8e9-7f901ce66b16"
+          },
+          {
+            "content": "I'll search for that course first.",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 49,
+                "prompt_tokens": 598,
+                "total_tokens": 647,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01142425,
+                "cost": 0.01142425,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2240393879868305409",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a24517-f01e-7fc3-91ce-e9c813d9118c-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_find",
+                "args": {
+                  "query": "chill"
+                },
+                "id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 598,
+              "output_tokens": 49,
+              "total_tokens": 647,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "sc-01: Chill Course; sc-04: Board Game Theory",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_7f3cee42-8645-471c-abb0-364588e6f229",
+            "tool_call_id": "call-d642695f-2331-43a4-ad01-d8725da1902b",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 43,
+                "prompt_tokens": 672,
+                "total_tokens": 715,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 512,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.00550396,
+                "cost": 0.00550396,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2240393887292223489",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a24517-f707-71a1-ad8a-82d87122ca6d-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-01"
+                },
+                "id": "chatcmpl-tool-92e018cc77377ce9",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 672,
+              "output_tokens": 43,
+              "total_tokens": 715,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 512,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Chill Course: Tuesday 18:00, Room 105, teacher A. Petrov, 15 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_f3fbd597-8a04-4412-971f-e233dfba88c5",
+            "tool_call_id": "chatcmpl-tool-92e018cc77377ce9",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "metadata": {
+        "tags": [
+          "graph:step:5"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "langgraph_step": 5,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:43bb6d40-c025-e44a-6c15-025855e6c598",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "591f1ae7-e036-483f-8c5e-c6d44df1d3b6",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "graph": null,
+          "update": {
+            "messages": [
+              {
+                "content": "The Chill Course meets **Tuesday at 18:00 in Room 105** (teacher: A. Petrov).",
+                "additional_kwargs": {
+                  "refusal": null
+                },
+                "response_metadata": {
+                  "token_usage": {
+                    "completion_tokens": 25,
+                    "prompt_tokens": 750,
+                    "total_tokens": 775,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 0,
+                      "rejected_prediction_tokens": null,
+                      "text_tokens": null,
+                      "image_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cached_tokens": 0,
+                      "image_tokens": null,
+                      "text_tokens": null,
+                      "video_tokens": 0
+                    },
+                    "server_tool_use": null,
+                    "cost_rub": 0.01258021,
+                    "cost": 0.01258021,
+                    "plugins": null
+                  },
+                  "model_provider": "openai",
+                  "model_name": "deepseek/deepseek-v4.1-flash",
+                  "system_fingerprint": null,
+                  "id": "gen_2240393889790562305",
+                  "finish_reason": "stop",
+                  "logprobs": null
+                },
+                "type": "ai",
+                "name": null,
+                "id": "lc_run--01a24517-f955-7af1-898b-eb42d6f4fb63-0",
+                "tool_calls": [],
+                "invalid_tool_calls": [],
+                "usage_metadata": {
+                  "input_tokens": 750,
+                  "output_tokens": 25,
+                  "total_tokens": 775,
+                  "input_token_details": {
+                    "audio": 0,
+                    "cache_read": 0,
+                    "cache_creation": 0
+                  },
+                  "output_token_details": {
+                    "audio": 0,
+                    "reasoning": 0
+                  }
+                }
+              }
+            ]
+          },
+          "resume": null,
+          "goto": []
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "3f94c5ece4cf6dcf",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "sdk-experiment",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 1.479,
+      "projectId": "assistant",
+      "createdAt": "2026-12-05T07:25:30.791Z",
+      "updatedAt": "2026-12-05T07:25:30.825Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    }
+  ],
+  "scores": [
+    {
+      "dataType": "NUMERIC",
+      "value": 1.0,
+      "id": "8c468914afbbbf7d",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "name": "correctness",
+      "source": "API",
+      "observationId": "a85015151388e8b9",
+      "timestamp": "2026-12-05T07:25:33.102000Z",
+      "createdAt": "2026-12-05T07:25:33.454000Z",
+      "updatedAt": "2026-12-05T07:25:38.581000Z",
+      "comment": "The response correctly states that the Chill Course meets on Tuesday at 18:00 in Room 105, matching the reference output for both requested details. The added teacher information (A. Petrov) is extra but does not contradict the reference or alter the requested meeting time and location. Thus, the score should be: true.",
+      "metadata": {},
+      "environment": "default",
+      "projectId": "assistant",
+      "authorUserId": null,
+      "configId": null,
+      "queueId": null,
+      "executionTraceId": null,
+      "stringValue": null
+    },
+    {
+      "dataType": "NUMERIC",
+      "value": 1.0,
+      "id": "5c66935728e09d2e",
+      "traceId": "5c5fd157a7c15502c8d9ac25c41590ae",
+      "name": "trajectory_strict_match",
+      "source": "API",
+      "observationId": "a85015151388e8b9",
+      "timestamp": "2026-12-05T07:25:30.273000Z",
+      "createdAt": "2026-12-05T07:25:30.401000Z",
+      "updatedAt": "2026-12-05T07:25:35.442000Z",
+      "metadata": {},
+      "environment": "default",
+      "projectId": "assistant",
+      "authorUserId": null,
+      "comment": null,
+      "configId": null,
+      "queueId": null,
+      "executionTraceId": null,
+      "stringValue": null
+    }
+  ],
+  "projectId": "assistant",
+  "bookmarked": false,
+  "createdAt": "2026-12-05T07:25:30.796Z",
+  "updatedAt": "2026-12-05T07:25:35.820Z",
+  "sessionId": null,
+  "release": null,
+  "version": null,
+  "userId": null,
+  "externalId": null
+}
