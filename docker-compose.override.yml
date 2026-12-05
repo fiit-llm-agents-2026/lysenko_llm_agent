@@ -1,8 +1,8 @@
 services:
   langfuse-worker:
-    image: docker.io/langfuse/langfuse-worker:3.224.0
+    image: docker.io/langfuse/langfuse-worker:3.225.7
   langfuse-web:
-    image: docker.io/langfuse/langfuse:3.224.0
+    image: docker.io/langfuse/langfuse:3.225.7
     environment:
       LANGFUSE_INIT_ORG_ID: agents-course
       LANGFUSE_INIT_ORG_NAME: LLM Agents Course
