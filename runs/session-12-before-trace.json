@@ -1,0 +1,4518 @@
+{
+  "id": "6249dd5488df42e355340a1a25296ea5",
+  "timestamp": "2026-12-12T07:57:26.828000Z",
+  "name": "session-12-before",
+  "input": [
+    "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday.",
+    "Which of those electives has more free seats? Verify the instructor and room for that one."
+  ],
+  "output": [
+    "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+    "Confirmed for LLM Agents (sc-02):\n- **Instructor:** I. Smirnov\n- **Room:** 412\n- (Schedule: Friday 16:30; 25 seats free — the higher of the two electives.)"
+  ],
+  "metadata": {
+    "ls_integration": "langchain_create_agent",
+    "thread_id": "0340f60759d948dc8de975f81b681b51",
+    "resourceAttributes": {
+      "telemetry.sdk.language": "python",
+      "telemetry.sdk.name": "opentelemetry",
+      "telemetry.sdk.version": "1.45.0",
+      "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+      "service.name": "unknown_service:python"
+    },
+    "scope": {
+      "name": "langfuse-sdk",
+      "version": "4.16.0",
+      "attributes": {
+        "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+      }
+    }
+  },
+  "tags": [],
+  "public": false,
+  "environment": "default",
+  "htmlPath": "/project/assistant/traces/6249dd5488df42e355340a1a25296ea5",
+  "latency": 6.351,
+  "totalCost": 0.0008661,
+  "observations": [
+    {
+      "id": "f0b4214f5e2757ac",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "SPAN",
+      "name": "session-12-before",
+      "startTime": "2026-12-12T07:57:26.827000Z",
+      "endTime": "2026-12-12T07:57:33.178000Z",
+      "input": [
+        "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday.",
+        "Which of those electives has more free seats? Verify the instructor and room for that one."
+      ],
+      "metadata": {
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+        "Confirmed for LLM Agents (sc-02):\n- **Instructor:** I. Smirnov\n- **Room:** 412\n- (Schedule: Friday 16:30; 25 seats free — the higher of the two electives.)"
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 6.351,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:36.636Z",
+      "updatedAt": "2026-12-12T07:57:36.690Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "modelParameters": null,
+      "version": null,
+      "statusMessage": null,
+      "parentObservationId": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "a7c1d472bc026f8d",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "LangGraph",
+      "startTime": "2026-12-12T07:57:31.379000Z",
+      "endTime": "2026-12-12T07:57:33.145000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Which of those electives has more free seats? Verify the instructor and room for that one."
+          }
+        ]
+      },
+      "metadata": {
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "is_langchain_root": true,
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "messages": [
+          {
+            "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "e17eded3-1860-4ee8-be00-c4c4892334bd"
+          },
+          {
+            "content": "I'll start by setting up the task tracking, then search for the courses.",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 55,
+                "prompt_tokens": 578,
+                "total_tokens": 633,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01075962,
+                "cost": 0.01075962,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938650279833601",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c1ae-7091-9ee3-baab5259dabe-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_find",
+                "args": {
+                  "query": "ai"
+                },
+                "id": "call_507c577889614f5db21cfb08",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 578,
+              "output_tokens": 55,
+              "total_tokens": 633,
+              "input_token_details": {
+                "audio": 0,
+                "cache_creation": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_4daf6fd5-e333-45a8-afaa-126e4df8a950",
+            "tool_call_id": "call_507c577889614f5db21cfb08",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 160,
+                "prompt_tokens": 659,
+                "total_tokens": 819,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.0190679,
+                "cost": 0.0190679,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938657854222337",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c944-71c0-b6cd-fdb6885c06a0-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-02"
+                },
+                "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+                "type": "tool_call"
+              },
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-03"
+                },
+                "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 659,
+              "output_tokens": 160,
+              "total_tokens": 819,
+              "input_token_details": {
+                "audio": 0,
+                "cache_creation": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_233bc03c-7ee8-4921-83c9-d53d09ad53ee",
+            "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_f55d5aae-41ea-46ca-8500-c27705ee840b",
+            "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 171,
+                "prompt_tokens": 886,
+                "total_tokens": 1057,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 640,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01302778,
+                "cost": 0.01302778,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938662836924417",
+              "finish_reason": "stop",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-cdee-7753-a6d2-610bae517b49-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 886,
+              "output_tokens": 171,
+              "total_tokens": 1057,
+              "input_token_details": {
+                "audio": 0,
+                "cache_creation": 0,
+                "cache_read": 640
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Which of those electives has more free seats? Verify the instructor and room for that one.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "80a97b98-675b-4227-bc59-40cd06e6e413"
+          },
+          {
+            "content": "LLM Agents (sc-02) has more free seats: 25 vs. 20.\n\nVerifying its instructor and room:",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 69,
+                "prompt_tokens": 1079,
+                "total_tokens": 1148,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.02100387,
+                "cost": 0.02100387,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938668761903105",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-d377-7521-99a7-6c4376f67a36-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-02"
+                },
+                "id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1079,
+              "output_tokens": 69,
+              "total_tokens": 1148,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_35df5ac4-4f31-43d1-abb0-cd1a154a57ae",
+            "tool_call_id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Confirmed for LLM Agents (sc-02):\n- **Instructor:** I. Smirnov\n- **Room:** 412\n- (Schedule: Friday 16:30; 25 seats free — the higher of the two electives.)",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 52,
+                "prompt_tokens": 1184,
+                "total_tokens": 1236,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.0199743,
+                "cost": 0.0199743,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938673335791617",
+              "finish_reason": "stop",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-d7b4-7e30-9d36-b78276dff6eb-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1184,
+              "output_tokens": 52,
+              "total_tokens": 1236,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "f0b4214f5e2757ac",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 1.766,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:36.636Z",
+      "updatedAt": "2026-12-12T07:57:36.688Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "847537eed3d0fcb6",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "TOOL",
+      "name": "spec_course_info",
+      "startTime": "2026-12-12T07:57:32.464000Z",
+      "endTime": "2026-12-12T07:57:32.465000Z",
+      "modelParameters": {},
+      "input": {
+        "course_id": "sc-02"
+      },
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 9,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:7ab253b4-4366-c220-f51a-7d67ef944a11",
+        "checkpoint_ns": "tools:7ab253b4-4366-c220-f51a-7d67ef944a11",
+        "color": "green",
+        "tool_call_id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "spec_course_info",
+        "id": "lc_35df5ac4-4f31-43d1-abb0-cd1a154a57ae",
+        "tool_call_id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+        "artifact": null,
+        "status": "success"
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "79c6010efa0a5578",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.001,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:36.636Z",
+      "updatedAt": "2026-12-12T07:57:36.688Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "636dcf3c9ab11cad",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "model",
+      "startTime": "2026-12-12T07:57:32.466000Z",
+      "endTime": "2026-12-12T07:57:33.143000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "e17eded3-1860-4ee8-be00-c4c4892334bd"
+          },
+          {
+            "content": "I'll start by setting up the task tracking, then search for the courses.",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 55,
+                "prompt_tokens": 578,
+                "total_tokens": 633,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01075962,
+                "cost": 0.01075962,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938650279833601",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c1ae-7091-9ee3-baab5259dabe-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_find",
+                "args": {
+                  "query": "ai"
+                },
+                "id": "call_507c577889614f5db21cfb08",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 578,
+              "output_tokens": 55,
+              "total_tokens": 633,
+              "input_token_details": {
+                "audio": 0,
+                "cache_creation": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_4daf6fd5-e333-45a8-afaa-126e4df8a950",
+            "tool_call_id": "call_507c577889614f5db21cfb08",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 160,
+                "prompt_tokens": 659,
+                "total_tokens": 819,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.0190679,
+                "cost": 0.0190679,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938657854222337",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c944-71c0-b6cd-fdb6885c06a0-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-02"
+                },
+                "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+                "type": "tool_call"
+              },
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-03"
+                },
+                "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 659,
+              "output_tokens": 160,
+              "total_tokens": 819,
+              "input_token_details": {
+                "audio": 0,
+                "cache_creation": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_233bc03c-7ee8-4921-83c9-d53d09ad53ee",
+            "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_f55d5aae-41ea-46ca-8500-c27705ee840b",
+            "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 171,
+                "prompt_tokens": 886,
+                "total_tokens": 1057,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 640,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01302778,
+                "cost": 0.01302778,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938662836924417",
+              "finish_reason": "stop",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-cdee-7753-a6d2-610bae517b49-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 886,
+              "output_tokens": 171,
+              "total_tokens": 1057,
+              "input_token_details": {
+                "audio": 0,
+                "cache_creation": 0,
+                "cache_read": 640
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Which of those electives has more free seats? Verify the instructor and room for that one.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "80a97b98-675b-4227-bc59-40cd06e6e413"
+          },
+          {
+            "content": "LLM Agents (sc-02) has more free seats: 25 vs. 20.\n\nVerifying its instructor and room:",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 69,
+                "prompt_tokens": 1079,
+                "total_tokens": 1148,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.02100387,
+                "cost": 0.02100387,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938668761903105",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-d377-7521-99a7-6c4376f67a36-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-02"
+                },
+                "id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 1079,
+              "output_tokens": 69,
+              "total_tokens": 1148,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_35df5ac4-4f31-43d1-abb0-cd1a154a57ae",
+            "tool_call_id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "metadata": {
+        "tags": [
+          "graph:step:10"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 10,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:ac1454ca-46ae-a1f4-0a56-9ce72dd1486d",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "graph": null,
+          "update": {
+            "messages": [
+              {
+                "content": "Confirmed for LLM Agents (sc-02):\n- **Instructor:** I. Smirnov\n- **Room:** 412\n- (Schedule: Friday 16:30; 25 seats free — the higher of the two electives.)",
+                "additional_kwargs": {
+                  "refusal": null
+                },
+                "response_metadata": {
+                  "token_usage": {
+                    "completion_tokens": 52,
+                    "prompt_tokens": 1184,
+                    "total_tokens": 1236,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 0,
+                      "rejected_prediction_tokens": null,
+                      "text_tokens": null,
+                      "image_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cached_tokens": 0,
+                      "image_tokens": null,
+                      "text_tokens": null,
+                      "video_tokens": 0
+                    },
+                    "server_tool_use": null,
+                    "cost_rub": 0.0199743,
+                    "cost": 0.0199743,
+                    "plugins": null
+                  },
+                  "model_provider": "openai",
+                  "model_name": "deepseek/deepseek-v4.1-flash",
+                  "system_fingerprint": null,
+                  "id": "gen_2242938673335791617",
+                  "finish_reason": "stop",
+                  "logprobs": null
+                },
+                "type": "ai",
+                "name": null,
+                "id": "lc_run--01a26941-d7b4-7e30-9d36-b78276dff6eb-0",
+                "tool_calls": [],
+                "invalid_tool_calls": [],
+                "usage_metadata": {
+                  "input_tokens": 1184,
+                  "output_tokens": 52,
+                  "total_tokens": 1236,
+                  "input_token_details": {
+                    "audio": 0,
+                    "cache_read": 0,
+                    "cache_creation": 0
+                  },
+                  "output_token_details": {
+                    "audio": 0,
+                    "reasoning": 0
+                  }
+                }
+              }
+            ]
+          },
+          "resume": null,
+          "goto": []
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "a7c1d472bc026f8d",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.677,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:36.636Z",
+      "updatedAt": "2026-12-12T07:57:36.687Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "79c6010efa0a5578",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "tools",
+      "startTime": "2026-12-12T07:57:32.463000Z",
+      "endTime": "2026-12-12T07:57:32.465000Z",
+      "modelParameters": {},
+      "input": [
+        {
+          "name": "spec_course_info",
+          "args": {
+            "course_id": "sc-02"
+          },
+          "id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+          "type": "tool_call"
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "graph:step:9"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 9,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:7ab253b4-4366-c220-f51a-7d67ef944a11",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "messages": [
+          {
+            "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_35df5ac4-4f31-43d1-abb0-cd1a154a57ae",
+            "tool_call_id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "a7c1d472bc026f8d",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.002,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:36.636Z",
+      "updatedAt": "2026-12-12T07:57:36.687Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "ca3becaba6c2a485",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "model",
+      "startTime": "2026-12-12T07:57:31.381000Z",
+      "endTime": "2026-12-12T07:57:32.461000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "e17eded3-1860-4ee8-be00-c4c4892334bd"
+          },
+          {
+            "content": "I'll start by setting up the task tracking, then search for the courses.",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 55,
+                "prompt_tokens": 578,
+                "total_tokens": 633,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01075962,
+                "cost": 0.01075962,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938650279833601",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c1ae-7091-9ee3-baab5259dabe-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_find",
+                "args": {
+                  "query": "ai"
+                },
+                "id": "call_507c577889614f5db21cfb08",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 578,
+              "output_tokens": 55,
+              "total_tokens": 633,
+              "input_token_details": {
+                "audio": 0,
+                "cache_creation": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_4daf6fd5-e333-45a8-afaa-126e4df8a950",
+            "tool_call_id": "call_507c577889614f5db21cfb08",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 160,
+                "prompt_tokens": 659,
+                "total_tokens": 819,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.0190679,
+                "cost": 0.0190679,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938657854222337",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c944-71c0-b6cd-fdb6885c06a0-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-02"
+                },
+                "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+                "type": "tool_call"
+              },
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-03"
+                },
+                "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 659,
+              "output_tokens": 160,
+              "total_tokens": 819,
+              "input_token_details": {
+                "audio": 0,
+                "cache_creation": 0,
+                "cache_read": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_233bc03c-7ee8-4921-83c9-d53d09ad53ee",
+            "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_f55d5aae-41ea-46ca-8500-c27705ee840b",
+            "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 171,
+                "prompt_tokens": 886,
+                "total_tokens": 1057,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 640,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01302778,
+                "cost": 0.01302778,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938662836924417",
+              "finish_reason": "stop",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-cdee-7753-a6d2-610bae517b49-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 886,
+              "output_tokens": 171,
+              "total_tokens": 1057,
+              "input_token_details": {
+                "audio": 0,
+                "cache_creation": 0,
+                "cache_read": 640
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "Which of those electives has more free seats? Verify the instructor and room for that one.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "80a97b98-675b-4227-bc59-40cd06e6e413"
+          }
+        ]
+      },
+      "metadata": {
+        "tags": [
+          "graph:step:8"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 8,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:4a9253da-360c-9fae-dfc5-8ecb0f492d51",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "graph": null,
+          "update": {
+            "messages": [
+              {
+                "content": "LLM Agents (sc-02) has more free seats: 25 vs. 20.\n\nVerifying its instructor and room:",
+                "additional_kwargs": {
+                  "refusal": null
+                },
+                "response_metadata": {
+                  "token_usage": {
+                    "completion_tokens": 69,
+                    "prompt_tokens": 1079,
+                    "total_tokens": 1148,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 0,
+                      "rejected_prediction_tokens": null,
+                      "text_tokens": null,
+                      "image_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cached_tokens": 0,
+                      "image_tokens": null,
+                      "text_tokens": null,
+                      "video_tokens": 0
+                    },
+                    "server_tool_use": null,
+                    "cost_rub": 0.02100387,
+                    "cost": 0.02100387,
+                    "plugins": null
+                  },
+                  "model_provider": "openai",
+                  "model_name": "deepseek/deepseek-v4.1-flash",
+                  "system_fingerprint": null,
+                  "id": "gen_2242938668761903105",
+                  "finish_reason": "tool_calls",
+                  "logprobs": null
+                },
+                "type": "ai",
+                "name": null,
+                "id": "lc_run--01a26941-d377-7521-99a7-6c4376f67a36-0",
+                "tool_calls": [
+                  {
+                    "name": "spec_course_info",
+                    "args": {
+                      "course_id": "sc-02"
+                    },
+                    "id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+                    "type": "tool_call"
+                  }
+                ],
+                "invalid_tool_calls": [],
+                "usage_metadata": {
+                  "input_tokens": 1079,
+                  "output_tokens": 69,
+                  "total_tokens": 1148,
+                  "input_token_details": {
+                    "audio": 0,
+                    "cache_read": 0,
+                    "cache_creation": 0
+                  },
+                  "output_token_details": {
+                    "audio": 0,
+                    "reasoning": 0
+                  }
+                }
+              }
+            ]
+          },
+          "resume": null,
+          "goto": []
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "a7c1d472bc026f8d",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 1.08,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:36.636Z",
+      "updatedAt": "2026-12-12T07:57:36.687Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "0949ab3889e017aa",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "GENERATION",
+      "name": "ChatOpenAI",
+      "startTime": "2026-12-12T07:57:31.383000Z",
+      "endTime": "2026-12-12T07:57:32.460000Z",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "modelParameters": {},
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the university special courses desk. Use the tools before answering; course ids come from spec_course_find. Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday."
+        },
+        {
+          "role": "assistant",
+          "content": "I'll start by setting up the task tracking, then search for the courses.",
+          "tool_calls": [
+            {
+              "name": "spec_course_find",
+              "args": {
+                "query": "ai"
+              },
+              "id": "call_507c577889614f5db21cfb08",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+          "tool_call_id": "call_507c577889614f5db21cfb08"
+        },
+        {
+          "role": "assistant",
+          "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+          "tool_calls": [
+            {
+              "name": "spec_course_info",
+              "args": {
+                "course_id": "sc-02"
+              },
+              "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+              "type": "tool_call"
+            },
+            {
+              "name": "spec_course_info",
+              "args": {
+                "course_id": "sc-03"
+              },
+              "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+          "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae"
+        },
+        {
+          "role": "tool",
+          "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+          "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7"
+        },
+        {
+          "role": "assistant",
+          "content": "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "user",
+          "content": "Which of those electives has more free seats? Verify the instructor and room for that one."
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_find",
+              "description": "Find university special courses by one word.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "description": "A title word, a topic tag or a weekday, for example 'ai' or 'friday'. Returns course ids for spec_course_info and spec_course_enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_info",
+              "description": "Show the schedule, room, teacher and free seats of one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-01'.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_enroll",
+              "description": "Enroll the named student in one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-02'.",
+                    "type": "string"
+                  },
+                  "student": {
+                    "description": "Name of the student to enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id",
+                  "student"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_chat_model",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 8,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:4a9253da-360c-9fae-dfc5-8ecb0f492d51",
+        "checkpoint_ns": "model:4a9253da-360c-9fae-dfc5-8ecb0f492d51",
+        "ls_provider": "openai",
+        "ls_model_name": "deepseek/deepseek-v4.1-flash@reasoning_effort=none",
+        "ls_model_type": "chat",
+        "lc_versions": {
+          "langchain-core": "1.9.1",
+          "langchain": "1.4.3",
+          "langchain-openai": "1.6.7"
+        },
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "role": "assistant",
+        "content": "LLM Agents (sc-02) has more free seats: 25 vs. 20.\n\nVerifying its instructor and room:",
+        "tool_calls": [
+          {
+            "name": "spec_course_info",
+            "args": {
+              "course_id": "sc-02"
+            },
+            "id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+            "type": "tool_call"
+          }
+        ],
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "usage": {
+        "input": 1079,
+        "output": 69,
+        "total": 1148,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "ca3becaba6c2a485",
+      "usageDetails": {
+        "input": 1079,
+        "output": 69,
+        "total": 1148,
+        "input_audio": 0,
+        "input_cache_read": 0,
+        "input_cache_creation": 0,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {
+        "input": 0.00016185,
+        "output": 4.14e-05,
+        "total": 0.00020325
+      },
+      "environment": "default",
+      "modelId": "cmwgk86wj0004rt07cz9xpgc7",
+      "inputPrice": 1.5e-07,
+      "outputPrice": 6e-07,
+      "totalPrice": 0.0,
+      "calculatedInputCost": 0.00016185,
+      "calculatedOutputCost": 4.14e-05,
+      "calculatedTotalCost": 0.00020325,
+      "latency": 1.077,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:36.636Z",
+      "updatedAt": "2026-12-12T07:57:36.686Z",
+      "usagePricingTierId": "cmwgk86wj0004rt07cz9xpgc7_tier_default",
+      "usagePricingTierName": "Standard",
+      "unit": "TOKENS",
+      "promptTokens": 1079,
+      "completionTokens": 69,
+      "totalTokens": 1148,
+      "completionStartTime": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "timeToFirstToken": null
+    },
+    {
+      "id": "f7c69e76b10e6ce2",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "GENERATION",
+      "name": "ChatOpenAI",
+      "startTime": "2026-12-12T07:57:32.468000Z",
+      "endTime": "2026-12-12T07:57:33.142000Z",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "modelParameters": {},
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the university special courses desk. Use the tools before answering; course ids come from spec_course_find. Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday."
+        },
+        {
+          "role": "assistant",
+          "content": "I'll start by setting up the task tracking, then search for the courses.",
+          "tool_calls": [
+            {
+              "name": "spec_course_find",
+              "args": {
+                "query": "ai"
+              },
+              "id": "call_507c577889614f5db21cfb08",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+          "tool_call_id": "call_507c577889614f5db21cfb08"
+        },
+        {
+          "role": "assistant",
+          "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+          "tool_calls": [
+            {
+              "name": "spec_course_info",
+              "args": {
+                "course_id": "sc-02"
+              },
+              "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+              "type": "tool_call"
+            },
+            {
+              "name": "spec_course_info",
+              "args": {
+                "course_id": "sc-03"
+              },
+              "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+          "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae"
+        },
+        {
+          "role": "tool",
+          "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+          "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7"
+        },
+        {
+          "role": "assistant",
+          "content": "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "user",
+          "content": "Which of those electives has more free seats? Verify the instructor and room for that one."
+        },
+        {
+          "role": "assistant",
+          "content": "LLM Agents (sc-02) has more free seats: 25 vs. 20.\n\nVerifying its instructor and room:",
+          "tool_calls": [
+            {
+              "name": "spec_course_info",
+              "args": {
+                "course_id": "sc-02"
+              },
+              "id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+          "tool_call_id": "call-3e7beb09-45db-4deb-8b99-c03be15eff2e"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_find",
+              "description": "Find university special courses by one word.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "description": "A title word, a topic tag or a weekday, for example 'ai' or 'friday'. Returns course ids for spec_course_info and spec_course_enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_info",
+              "description": "Show the schedule, room, teacher and free seats of one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-01'.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_enroll",
+              "description": "Enroll the named student in one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-02'.",
+                    "type": "string"
+                  },
+                  "student": {
+                    "description": "Name of the student to enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id",
+                  "student"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_chat_model",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 10,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:ac1454ca-46ae-a1f4-0a56-9ce72dd1486d",
+        "checkpoint_ns": "model:ac1454ca-46ae-a1f4-0a56-9ce72dd1486d",
+        "ls_provider": "openai",
+        "ls_model_name": "deepseek/deepseek-v4.1-flash@reasoning_effort=none",
+        "ls_model_type": "chat",
+        "lc_versions": {
+          "langchain-core": "1.9.1",
+          "langchain": "1.4.3",
+          "langchain-openai": "1.6.7"
+        },
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "role": "assistant",
+        "content": "Confirmed for LLM Agents (sc-02):\n- **Instructor:** I. Smirnov\n- **Room:** 412\n- (Schedule: Friday 16:30; 25 seats free — the higher of the two electives.)",
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "usage": {
+        "input": 1184,
+        "output": 52,
+        "total": 1236,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "636dcf3c9ab11cad",
+      "usageDetails": {
+        "input": 1184,
+        "output": 52,
+        "total": 1236,
+        "input_audio": 0,
+        "input_cache_read": 0,
+        "input_cache_creation": 0,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {
+        "input": 0.0001776,
+        "output": 3.12e-05,
+        "total": 0.0002088
+      },
+      "environment": "default",
+      "modelId": "cmwgk86wj0004rt07cz9xpgc7",
+      "inputPrice": 1.5e-07,
+      "outputPrice": 6e-07,
+      "totalPrice": 0.0,
+      "calculatedInputCost": 0.0001776,
+      "calculatedOutputCost": 3.12e-05,
+      "calculatedTotalCost": 0.0002088,
+      "latency": 0.674,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:36.636Z",
+      "updatedAt": "2026-12-12T07:57:36.685Z",
+      "usagePricingTierId": "cmwgk86wj0004rt07cz9xpgc7_tier_default",
+      "usagePricingTierName": "Standard",
+      "unit": "TOKENS",
+      "promptTokens": 1184,
+      "completionTokens": 52,
+      "totalTokens": 1236,
+      "completionStartTime": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "timeToFirstToken": null
+    },
+    {
+      "id": "b5544c0004237471",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "tools",
+      "startTime": "2026-12-12T07:57:29.961000Z",
+      "endTime": "2026-12-12T07:57:29.964000Z",
+      "modelParameters": {},
+      "input": [
+        {
+          "name": "spec_course_info",
+          "args": {
+            "course_id": "sc-03"
+          },
+          "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+          "type": "tool_call"
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "graph:step:4"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 4,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          1,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:d9f8a71e-02e8-7587-361d-2d10fef00866",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "messages": [
+          {
+            "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_f55d5aae-41ea-46ca-8500-c27705ee840b",
+            "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "d719f9637a48d6da",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.003,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.582Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "d719f9637a48d6da",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "LangGraph",
+      "startTime": "2026-12-12T07:57:26.828000Z",
+      "endTime": "2026-12-12T07:57:31.379000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday."
+          }
+        ]
+      },
+      "metadata": {
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "is_langchain_root": true,
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "messages": [
+          {
+            "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "e17eded3-1860-4ee8-be00-c4c4892334bd"
+          },
+          {
+            "content": "I'll start by setting up the task tracking, then search for the courses.",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 55,
+                "prompt_tokens": 578,
+                "total_tokens": 633,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01075962,
+                "cost": 0.01075962,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938650279833601",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c1ae-7091-9ee3-baab5259dabe-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_find",
+                "args": {
+                  "query": "ai"
+                },
+                "id": "call_507c577889614f5db21cfb08",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 578,
+              "output_tokens": 55,
+              "total_tokens": 633,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_4daf6fd5-e333-45a8-afaa-126e4df8a950",
+            "tool_call_id": "call_507c577889614f5db21cfb08",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 160,
+                "prompt_tokens": 659,
+                "total_tokens": 819,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.0190679,
+                "cost": 0.0190679,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938657854222337",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c944-71c0-b6cd-fdb6885c06a0-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-02"
+                },
+                "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+                "type": "tool_call"
+              },
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-03"
+                },
+                "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 659,
+              "output_tokens": 160,
+              "total_tokens": 819,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_233bc03c-7ee8-4921-83c9-d53d09ad53ee",
+            "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_f55d5aae-41ea-46ca-8500-c27705ee840b",
+            "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 171,
+                "prompt_tokens": 886,
+                "total_tokens": 1057,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 640,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01302778,
+                "cost": 0.01302778,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938662836924417",
+              "finish_reason": "stop",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-cdee-7753-a6d2-610bae517b49-0",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 886,
+              "output_tokens": 171,
+              "total_tokens": 1057,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 640,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "f0b4214f5e2757ac",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 4.551,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.582Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "2776cd9a447127c2",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "model",
+      "startTime": "2026-12-12T07:57:29.965000Z",
+      "endTime": "2026-12-12T07:57:31.377000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "e17eded3-1860-4ee8-be00-c4c4892334bd"
+          },
+          {
+            "content": "I'll start by setting up the task tracking, then search for the courses.",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 55,
+                "prompt_tokens": 578,
+                "total_tokens": 633,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01075962,
+                "cost": 0.01075962,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938650279833601",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c1ae-7091-9ee3-baab5259dabe-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_find",
+                "args": {
+                  "query": "ai"
+                },
+                "id": "call_507c577889614f5db21cfb08",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 578,
+              "output_tokens": 55,
+              "total_tokens": 633,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_4daf6fd5-e333-45a8-afaa-126e4df8a950",
+            "tool_call_id": "call_507c577889614f5db21cfb08",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 160,
+                "prompt_tokens": 659,
+                "total_tokens": 819,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.0190679,
+                "cost": 0.0190679,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938657854222337",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c944-71c0-b6cd-fdb6885c06a0-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-02"
+                },
+                "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+                "type": "tool_call"
+              },
+              {
+                "name": "spec_course_info",
+                "args": {
+                  "course_id": "sc-03"
+                },
+                "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 659,
+              "output_tokens": 160,
+              "total_tokens": 819,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_233bc03c-7ee8-4921-83c9-d53d09ad53ee",
+            "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+            "artifact": null,
+            "status": "success"
+          },
+          {
+            "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_f55d5aae-41ea-46ca-8500-c27705ee840b",
+            "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "metadata": {
+        "tags": [
+          "graph:step:5"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 5,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:b0ddcb08-e873-0c60-868d-0b95fd919fa1",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "graph": null,
+          "update": {
+            "messages": [
+              {
+                "content": "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+                "additional_kwargs": {
+                  "refusal": null
+                },
+                "response_metadata": {
+                  "token_usage": {
+                    "completion_tokens": 171,
+                    "prompt_tokens": 886,
+                    "total_tokens": 1057,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 0,
+                      "rejected_prediction_tokens": null,
+                      "text_tokens": null,
+                      "image_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cached_tokens": 640,
+                      "image_tokens": null,
+                      "text_tokens": null,
+                      "video_tokens": 0
+                    },
+                    "server_tool_use": null,
+                    "cost_rub": 0.01302778,
+                    "cost": 0.01302778,
+                    "plugins": null
+                  },
+                  "model_provider": "openai",
+                  "model_name": "deepseek/deepseek-v4.1-flash",
+                  "system_fingerprint": null,
+                  "id": "gen_2242938662836924417",
+                  "finish_reason": "stop",
+                  "logprobs": null
+                },
+                "type": "ai",
+                "name": null,
+                "id": "lc_run--01a26941-cdee-7753-a6d2-610bae517b49-0",
+                "tool_calls": [],
+                "invalid_tool_calls": [],
+                "usage_metadata": {
+                  "input_tokens": 886,
+                  "output_tokens": 171,
+                  "total_tokens": 1057,
+                  "input_token_details": {
+                    "audio": 0,
+                    "cache_read": 640,
+                    "cache_creation": 0
+                  },
+                  "output_token_details": {
+                    "audio": 0,
+                    "reasoning": 0
+                  }
+                }
+              }
+            ]
+          },
+          "resume": null,
+          "goto": []
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "d719f9637a48d6da",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 1.412,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.581Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "5ca639b039ec7c48",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "GENERATION",
+      "name": "ChatOpenAI",
+      "startTime": "2026-12-12T07:57:29.966000Z",
+      "endTime": "2026-12-12T07:57:31.376000Z",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "modelParameters": {},
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the university special courses desk. Use the tools before answering; course ids come from spec_course_find. Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday."
+        },
+        {
+          "role": "assistant",
+          "content": "I'll start by setting up the task tracking, then search for the courses.",
+          "tool_calls": [
+            {
+              "name": "spec_course_find",
+              "args": {
+                "query": "ai"
+              },
+              "id": "call_507c577889614f5db21cfb08",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+          "tool_call_id": "call_507c577889614f5db21cfb08"
+        },
+        {
+          "role": "assistant",
+          "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+          "tool_calls": [
+            {
+              "name": "spec_course_info",
+              "args": {
+                "course_id": "sc-02"
+              },
+              "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+              "type": "tool_call"
+            },
+            {
+              "name": "spec_course_info",
+              "args": {
+                "course_id": "sc-03"
+              },
+              "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+          "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae"
+        },
+        {
+          "role": "tool",
+          "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+          "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_find",
+              "description": "Find university special courses by one word.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "description": "A title word, a topic tag or a weekday, for example 'ai' or 'friday'. Returns course ids for spec_course_info and spec_course_enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_info",
+              "description": "Show the schedule, room, teacher and free seats of one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-01'.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_enroll",
+              "description": "Enroll the named student in one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-02'.",
+                    "type": "string"
+                  },
+                  "student": {
+                    "description": "Name of the student to enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id",
+                  "student"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_chat_model",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 5,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:b0ddcb08-e873-0c60-868d-0b95fd919fa1",
+        "checkpoint_ns": "model:b0ddcb08-e873-0c60-868d-0b95fd919fa1",
+        "ls_provider": "openai",
+        "ls_model_name": "deepseek/deepseek-v4.1-flash@reasoning_effort=none",
+        "ls_model_type": "chat",
+        "lc_versions": {
+          "langchain-core": "1.9.1",
+          "langchain": "1.4.3",
+          "langchain-openai": "1.6.7"
+        },
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "role": "assistant",
+        "content": "**Tasks:** 1. Search ✅ · 2. Verification ✅ · 3. Comparison ✅\n\n**Verified details**\n\n| Course | Day/Time | Room | Teacher | Free seats |\n|---|---|---|---|---|\n| LLM Agents (sc-02) | Friday 16:30 | 412 | I. Smirnov | 25 |\n| Computer Vision (sc-03) | Monday 14:00 | 301 | E. Volkova | 20 |\n\n**Comparison:** Both have seats available. Only LLM Agents meets on a Friday; Computer Vision is Monday, so it fails your requirement.\n\n**Recommendation: LLM Agents (sc-02)** — Friday 16:30, Room 412, 25 seats free. It's the only one you can attend on Friday. Want me to enroll you?",
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "usage": {
+        "input": 886,
+        "output": 171,
+        "total": 1057,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "2776cd9a447127c2",
+      "usageDetails": {
+        "input": 246,
+        "output": 171,
+        "total": 1057,
+        "input_audio": 0,
+        "input_cache_read": 640,
+        "input_cache_creation": 0,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {
+        "input": 3.69e-05,
+        "output": 0.0001026,
+        "total": 0.0001395
+      },
+      "environment": "default",
+      "modelId": "cmwgk86wj0004rt07cz9xpgc7",
+      "inputPrice": 1.5e-07,
+      "outputPrice": 6e-07,
+      "totalPrice": 0.0,
+      "calculatedInputCost": 3.69e-05,
+      "calculatedOutputCost": 0.0001026,
+      "calculatedTotalCost": 0.0001395,
+      "latency": 1.41,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.581Z",
+      "usagePricingTierId": "cmwgk86wj0004rt07cz9xpgc7_tier_default",
+      "usagePricingTierName": "Standard",
+      "unit": "TOKENS",
+      "promptTokens": 886,
+      "completionTokens": 171,
+      "totalTokens": 1057,
+      "completionStartTime": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "timeToFirstToken": null
+    },
+    {
+      "id": "2682eec3aea16dea",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "GENERATION",
+      "name": "ChatOpenAI",
+      "startTime": "2026-12-12T07:57:28.773000Z",
+      "endTime": "2026-12-12T07:57:29.954000Z",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "modelParameters": {},
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the university special courses desk. Use the tools before answering; course ids come from spec_course_find. Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday."
+        },
+        {
+          "role": "assistant",
+          "content": "I'll start by setting up the task tracking, then search for the courses.",
+          "tool_calls": [
+            {
+              "name": "spec_course_find",
+              "args": {
+                "query": "ai"
+              },
+              "id": "call_507c577889614f5db21cfb08",
+              "type": "tool_call"
+            }
+          ],
+          "additional_kwargs": {
+            "refusal": null
+          }
+        },
+        {
+          "role": "tool",
+          "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+          "tool_call_id": "call_507c577889614f5db21cfb08"
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_find",
+              "description": "Find university special courses by one word.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "description": "A title word, a topic tag or a weekday, for example 'ai' or 'friday'. Returns course ids for spec_course_info and spec_course_enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_info",
+              "description": "Show the schedule, room, teacher and free seats of one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-01'.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_enroll",
+              "description": "Enroll the named student in one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-02'.",
+                    "type": "string"
+                  },
+                  "student": {
+                    "description": "Name of the student to enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id",
+                  "student"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_chat_model",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 3,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:a1e3719f-7e67-8dd5-bbad-25cc9c1f4196",
+        "checkpoint_ns": "model:a1e3719f-7e67-8dd5-bbad-25cc9c1f4196",
+        "ls_provider": "openai",
+        "ls_model_name": "deepseek/deepseek-v4.1-flash@reasoning_effort=none",
+        "ls_model_type": "chat",
+        "lc_versions": {
+          "langchain-core": "1.9.1",
+          "langchain": "1.4.3",
+          "langchain-openai": "1.6.7"
+        },
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "role": "assistant",
+        "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+        "tool_calls": [
+          {
+            "name": "spec_course_info",
+            "args": {
+              "course_id": "sc-02"
+            },
+            "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+            "type": "tool_call"
+          },
+          {
+            "name": "spec_course_info",
+            "args": {
+              "course_id": "sc-03"
+            },
+            "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+            "type": "tool_call"
+          }
+        ],
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "usage": {
+        "input": 659,
+        "output": 160,
+        "total": 819,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "3d03bd68611c1712",
+      "usageDetails": {
+        "input": 659,
+        "output": 160,
+        "total": 819,
+        "input_audio": 0,
+        "input_cache_read": 0,
+        "input_cache_creation": 0,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {
+        "input": 9.885e-05,
+        "output": 9.6e-05,
+        "total": 0.00019485
+      },
+      "environment": "default",
+      "modelId": "cmwgk86wj0004rt07cz9xpgc7",
+      "inputPrice": 1.5e-07,
+      "outputPrice": 6e-07,
+      "totalPrice": 0.0,
+      "calculatedInputCost": 9.885e-05,
+      "calculatedOutputCost": 9.6e-05,
+      "calculatedTotalCost": 0.00019485,
+      "latency": 1.181,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.581Z",
+      "usagePricingTierId": "cmwgk86wj0004rt07cz9xpgc7_tier_default",
+      "usagePricingTierName": "Standard",
+      "unit": "TOKENS",
+      "promptTokens": 659,
+      "completionTokens": 160,
+      "totalTokens": 819,
+      "completionStartTime": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "timeToFirstToken": null
+    },
+    {
+      "id": "3d03bd68611c1712",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "model",
+      "startTime": "2026-12-12T07:57:28.772000Z",
+      "endTime": "2026-12-12T07:57:29.955000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "e17eded3-1860-4ee8-be00-c4c4892334bd"
+          },
+          {
+            "content": "I'll start by setting up the task tracking, then search for the courses.",
+            "additional_kwargs": {
+              "refusal": null
+            },
+            "response_metadata": {
+              "token_usage": {
+                "completion_tokens": 55,
+                "prompt_tokens": 578,
+                "total_tokens": 633,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": 0,
+                  "reasoning_tokens": 0,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null,
+                  "image_tokens": 0
+                },
+                "prompt_tokens_details": {
+                  "audio_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "cached_tokens": 0,
+                  "image_tokens": null,
+                  "text_tokens": null,
+                  "video_tokens": 0
+                },
+                "server_tool_use": null,
+                "cost_rub": 0.01075962,
+                "cost": 0.01075962,
+                "plugins": null
+              },
+              "model_provider": "openai",
+              "model_name": "deepseek/deepseek-v4.1-flash",
+              "system_fingerprint": null,
+              "id": "gen_2242938650279833601",
+              "finish_reason": "tool_calls",
+              "logprobs": null
+            },
+            "type": "ai",
+            "name": null,
+            "id": "lc_run--01a26941-c1ae-7091-9ee3-baab5259dabe-0",
+            "tool_calls": [
+              {
+                "name": "spec_course_find",
+                "args": {
+                  "query": "ai"
+                },
+                "id": "call_507c577889614f5db21cfb08",
+                "type": "tool_call"
+              }
+            ],
+            "invalid_tool_calls": [],
+            "usage_metadata": {
+              "input_tokens": 578,
+              "output_tokens": 55,
+              "total_tokens": 633,
+              "input_token_details": {
+                "audio": 0,
+                "cache_read": 0,
+                "cache_creation": 0
+              },
+              "output_token_details": {
+                "audio": 0,
+                "reasoning": 0
+              }
+            }
+          },
+          {
+            "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_4daf6fd5-e333-45a8-afaa-126e4df8a950",
+            "tool_call_id": "call_507c577889614f5db21cfb08",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "metadata": {
+        "tags": [
+          "graph:step:3"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 3,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:a1e3719f-7e67-8dd5-bbad-25cc9c1f4196",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "graph": null,
+          "update": {
+            "messages": [
+              {
+                "content": "I have two candidates. Let me verify both. (Note: no `write_todos` tool is available in this environment, so I'll track the three tasks—search, verification, comparison—here in text.)\n\n**Tasks:** 1. Search ✅ (sc-02, sc-03) · 2. Verify schedules/rooms/seats ⏳ · 3. Compare & recommend ⏳\n\n",
+                "additional_kwargs": {
+                  "refusal": null
+                },
+                "response_metadata": {
+                  "token_usage": {
+                    "completion_tokens": 160,
+                    "prompt_tokens": 659,
+                    "total_tokens": 819,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 0,
+                      "rejected_prediction_tokens": null,
+                      "text_tokens": null,
+                      "image_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cached_tokens": 0,
+                      "image_tokens": null,
+                      "text_tokens": null,
+                      "video_tokens": 0
+                    },
+                    "server_tool_use": null,
+                    "cost_rub": 0.0190679,
+                    "cost": 0.0190679,
+                    "plugins": null
+                  },
+                  "model_provider": "openai",
+                  "model_name": "deepseek/deepseek-v4.1-flash",
+                  "system_fingerprint": null,
+                  "id": "gen_2242938657854222337",
+                  "finish_reason": "tool_calls",
+                  "logprobs": null
+                },
+                "type": "ai",
+                "name": null,
+                "id": "lc_run--01a26941-c944-71c0-b6cd-fdb6885c06a0-0",
+                "tool_calls": [
+                  {
+                    "name": "spec_course_info",
+                    "args": {
+                      "course_id": "sc-02"
+                    },
+                    "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+                    "type": "tool_call"
+                  },
+                  {
+                    "name": "spec_course_info",
+                    "args": {
+                      "course_id": "sc-03"
+                    },
+                    "id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+                    "type": "tool_call"
+                  }
+                ],
+                "invalid_tool_calls": [],
+                "usage_metadata": {
+                  "input_tokens": 659,
+                  "output_tokens": 160,
+                  "total_tokens": 819,
+                  "input_token_details": {
+                    "audio": 0,
+                    "cache_read": 0,
+                    "cache_creation": 0
+                  },
+                  "output_token_details": {
+                    "audio": 0,
+                    "reasoning": 0
+                  }
+                }
+              }
+            ]
+          },
+          "resume": null,
+          "goto": []
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "d719f9637a48d6da",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 1.183,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.580Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "b39729a4da33491d",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "tools",
+      "startTime": "2026-12-12T07:57:29.956000Z",
+      "endTime": "2026-12-12T07:57:29.964000Z",
+      "modelParameters": {},
+      "input": [
+        {
+          "name": "spec_course_info",
+          "args": {
+            "course_id": "sc-02"
+          },
+          "id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+          "type": "tool_call"
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "graph:step:4"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 4,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:c3e11f33-0e12-243b-0068-f23486225f4f",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "messages": [
+          {
+            "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_info",
+            "id": "lc_233bc03c-7ee8-4921-83c9-d53d09ad53ee",
+            "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "d719f9637a48d6da",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.008,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.580Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "8e59e424c4ce99c3",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "TOOL",
+      "name": "spec_course_info",
+      "startTime": "2026-12-12T07:57:29.959000Z",
+      "endTime": "2026-12-12T07:57:29.962000Z",
+      "modelParameters": {},
+      "input": {
+        "course_id": "sc-02"
+      },
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 4,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:c3e11f33-0e12-243b-0068-f23486225f4f",
+        "checkpoint_ns": "tools:c3e11f33-0e12-243b-0068-f23486225f4f",
+        "color": "green",
+        "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "content": "LLM Agents: Friday 16:30, Room 412, teacher I. Smirnov, 25 seats free.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "spec_course_info",
+        "id": "lc_233bc03c-7ee8-4921-83c9-d53d09ad53ee",
+        "tool_call_id": "call-f52a6085-9fa1-4464-9fa2-e86c204043ae",
+        "artifact": null,
+        "status": "success"
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "b39729a4da33491d",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.003,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.580Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "93941aefbaf26760",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "tools",
+      "startTime": "2026-12-12T07:57:28.768000Z",
+      "endTime": "2026-12-12T07:57:28.771000Z",
+      "modelParameters": {},
+      "input": [
+        {
+          "name": "spec_course_find",
+          "args": {
+            "query": "ai"
+          },
+          "id": "call_507c577889614f5db21cfb08",
+          "type": "tool_call"
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "graph:step:2"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 2,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:26acf20e-c8a2-cc20-37c0-2cf188d83961",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "messages": [
+          {
+            "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "tool",
+            "name": "spec_course_find",
+            "id": "lc_4daf6fd5-e333-45a8-afaa-126e4df8a950",
+            "tool_call_id": "call_507c577889614f5db21cfb08",
+            "artifact": null,
+            "status": "success"
+          }
+        ]
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "d719f9637a48d6da",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.003,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.579Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "18eb506a5c69d059",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "CHAIN",
+      "name": "model",
+      "startTime": "2026-12-12T07:57:26.829000Z",
+      "endTime": "2026-12-12T07:57:28.766000Z",
+      "modelParameters": {},
+      "input": {
+        "messages": [
+          {
+            "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday.",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": "e17eded3-1860-4ee8-be00-c4c4892334bd"
+          }
+        ]
+      },
+      "metadata": {
+        "tags": [
+          "graph:step:1"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 1,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:cb2e706d-f0dd-272b-6867-5de81be43fbb",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": [
+        {
+          "graph": null,
+          "update": {
+            "messages": [
+              {
+                "content": "I'll start by setting up the task tracking, then search for the courses.",
+                "additional_kwargs": {
+                  "refusal": null
+                },
+                "response_metadata": {
+                  "token_usage": {
+                    "completion_tokens": 55,
+                    "prompt_tokens": 578,
+                    "total_tokens": 633,
+                    "completion_tokens_details": {
+                      "accepted_prediction_tokens": null,
+                      "audio_tokens": 0,
+                      "reasoning_tokens": 0,
+                      "rejected_prediction_tokens": null,
+                      "text_tokens": null,
+                      "image_tokens": 0
+                    },
+                    "prompt_tokens_details": {
+                      "audio_tokens": 0,
+                      "cache_write_tokens": 0,
+                      "cached_tokens": 0,
+                      "image_tokens": null,
+                      "text_tokens": null,
+                      "video_tokens": 0
+                    },
+                    "server_tool_use": null,
+                    "cost_rub": 0.01075962,
+                    "cost": 0.01075962,
+                    "plugins": null
+                  },
+                  "model_provider": "openai",
+                  "model_name": "deepseek/deepseek-v4.1-flash",
+                  "system_fingerprint": null,
+                  "id": "gen_2242938650279833601",
+                  "finish_reason": "tool_calls",
+                  "logprobs": null
+                },
+                "type": "ai",
+                "name": null,
+                "id": "lc_run--01a26941-c1ae-7091-9ee3-baab5259dabe-0",
+                "tool_calls": [
+                  {
+                    "name": "spec_course_find",
+                    "args": {
+                      "query": "ai"
+                    },
+                    "id": "call_507c577889614f5db21cfb08",
+                    "type": "tool_call"
+                  }
+                ],
+                "invalid_tool_calls": [],
+                "usage_metadata": {
+                  "input_tokens": 578,
+                  "output_tokens": 55,
+                  "total_tokens": 633,
+                  "input_token_details": {
+                    "audio": 0,
+                    "cache_read": 0,
+                    "cache_creation": 0
+                  },
+                  "output_token_details": {
+                    "audio": 0,
+                    "reasoning": 0
+                  }
+                }
+              }
+            ]
+          },
+          "resume": null,
+          "goto": []
+        }
+      ],
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "d719f9637a48d6da",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 1.937,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.579Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "2e531e2315c0a962",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "TOOL",
+      "name": "spec_course_info",
+      "startTime": "2026-12-12T07:57:29.963000Z",
+      "endTime": "2026-12-12T07:57:29.963000Z",
+      "modelParameters": {},
+      "input": {
+        "course_id": "sc-03"
+      },
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 4,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          1,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:d9f8a71e-02e8-7587-361d-2d10fef00866",
+        "checkpoint_ns": "tools:d9f8a71e-02e8-7587-361d-2d10fef00866",
+        "color": "green",
+        "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "content": "Computer Vision: Monday 14:00, Room 301, teacher E. Volkova, 20 seats free.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "spec_course_info",
+        "id": "lc_f55d5aae-41ea-46ca-8500-c27705ee840b",
+        "tool_call_id": "call-ce68fcce-f503-4325-ba92-5a6ec1ee89a7",
+        "artifact": null,
+        "status": "success"
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "b5544c0004237471",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.0,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.576Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    },
+    {
+      "id": "544fef9b2e14b42c",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "GENERATION",
+      "name": "ChatOpenAI",
+      "startTime": "2026-12-12T07:57:26.830000Z",
+      "endTime": "2026-12-12T07:57:28.765000Z",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "modelParameters": {},
+      "input": [
+        {
+          "role": "system",
+          "content": "You are the university special courses desk. Use the tools before answering; course ids come from spec_course_find. Answer briefly."
+        },
+        {
+          "role": "user",
+          "content": "Track the search, verification and comparison as separate tasks with write_todos when that tool is available. If available, call it before searching and update it when the comparison is complete. Find the AI electives. For each, verify the schedule, room and free seats. Compare them and recommend one I can attend on Friday."
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_find",
+              "description": "Find university special courses by one word.",
+              "parameters": {
+                "properties": {
+                  "query": {
+                    "description": "A title word, a topic tag or a weekday, for example 'ai' or 'friday'. Returns course ids for spec_course_info and spec_course_enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "query"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_info",
+              "description": "Show the schedule, room, teacher and free seats of one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-01'.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "role": "tool",
+          "content": {
+            "type": "function",
+            "function": {
+              "name": "spec_course_enroll",
+              "description": "Enroll the named student in one course.",
+              "parameters": {
+                "properties": {
+                  "course_id": {
+                    "description": "A course id from spec_course_find, for example 'sc-02'.",
+                    "type": "string"
+                  },
+                  "student": {
+                    "description": "Name of the student to enroll.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "course_id",
+                  "student"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        }
+      ],
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_chat_model",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 1,
+        "langgraph_node": "model",
+        "langgraph_triggers": [
+          "branch:to:model"
+        ],
+        "langgraph_path": [
+          "__pregel_pull",
+          "model"
+        ],
+        "langgraph_checkpoint_ns": "model:cb2e706d-f0dd-272b-6867-5de81be43fbb",
+        "checkpoint_ns": "model:cb2e706d-f0dd-272b-6867-5de81be43fbb",
+        "ls_provider": "openai",
+        "ls_model_name": "deepseek/deepseek-v4.1-flash@reasoning_effort=none",
+        "ls_model_type": "chat",
+        "lc_versions": {
+          "langchain-core": "1.9.1",
+          "langchain": "1.4.3",
+          "langchain-openai": "1.6.7"
+        },
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "role": "assistant",
+        "content": "I'll start by setting up the task tracking, then search for the courses.",
+        "tool_calls": [
+          {
+            "name": "spec_course_find",
+            "args": {
+              "query": "ai"
+            },
+            "id": "call_507c577889614f5db21cfb08",
+            "type": "tool_call"
+          }
+        ],
+        "additional_kwargs": {
+          "refusal": null
+        }
+      },
+      "usage": {
+        "input": 578,
+        "output": 55,
+        "total": 633,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "18eb506a5c69d059",
+      "usageDetails": {
+        "input": 578,
+        "output": 55,
+        "total": 633,
+        "input_audio": 0,
+        "input_cache_read": 0,
+        "input_cache_creation": 0,
+        "output_audio": 0,
+        "output_reasoning": 0
+      },
+      "costDetails": {
+        "input": 8.67e-05,
+        "output": 3.3e-05,
+        "total": 0.0001197
+      },
+      "environment": "default",
+      "modelId": "cmwgk86wj0004rt07cz9xpgc7",
+      "inputPrice": 1.5e-07,
+      "outputPrice": 6e-07,
+      "totalPrice": 0.0,
+      "calculatedInputCost": 8.67e-05,
+      "calculatedOutputCost": 3.3e-05,
+      "calculatedTotalCost": 0.0001197,
+      "latency": 1.935,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.570Z",
+      "usagePricingTierId": "cmwgk86wj0004rt07cz9xpgc7_tier_default",
+      "usagePricingTierName": "Standard",
+      "unit": "TOKENS",
+      "promptTokens": 578,
+      "completionTokens": 55,
+      "totalTokens": 633,
+      "completionStartTime": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "timeToFirstToken": null
+    },
+    {
+      "id": "e28716e75eda1e85",
+      "traceId": "6249dd5488df42e355340a1a25296ea5",
+      "type": "TOOL",
+      "name": "spec_course_find",
+      "startTime": "2026-12-12T07:57:28.770000Z",
+      "endTime": "2026-12-12T07:57:28.771000Z",
+      "modelParameters": {},
+      "input": {
+        "query": "ai"
+      },
+      "metadata": {
+        "tags": [
+          "seq:step:1"
+        ],
+        "ls_integration": "langchain_create_agent",
+        "thread_id": "0340f60759d948dc8de975f81b681b51",
+        "langgraph_step": 2,
+        "langgraph_node": "tools",
+        "langgraph_triggers": [
+          "__pregel_push"
+        ],
+        "langgraph_path": [
+          "__pregel_push",
+          0,
+          false
+        ],
+        "langgraph_checkpoint_ns": "tools:26acf20e-c8a2-cc20-37c0-2cf188d83961",
+        "checkpoint_ns": "tools:26acf20e-c8a2-cc20-37c0-2cf188d83961",
+        "color": "green",
+        "tool_call_id": "call_507c577889614f5db21cfb08",
+        "resourceAttributes": {
+          "telemetry.sdk.language": "python",
+          "telemetry.sdk.name": "opentelemetry",
+          "telemetry.sdk.version": "1.45.0",
+          "service.instance.id": "401e010a-f1c8-4a8a-b35e-a0fff0a218be",
+          "service.name": "unknown_service:python"
+        },
+        "scope": {
+          "name": "langfuse-sdk",
+          "version": "4.16.0",
+          "attributes": {
+            "public_key": "pk-lf-90f50cb68f8133d6599eb58fd787b052"
+          }
+        }
+      },
+      "output": {
+        "content": "sc-02: LLM Agents; sc-03: Computer Vision",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "spec_course_find",
+        "id": "lc_4daf6fd5-e333-45a8-afaa-126e4df8a950",
+        "tool_call_id": "call_507c577889614f5db21cfb08",
+        "artifact": null,
+        "status": "success"
+      },
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "total": 0,
+        "unit": "TOKENS"
+      },
+      "level": "DEFAULT",
+      "parentObservationId": "93941aefbaf26760",
+      "usageDetails": {},
+      "costDetails": {},
+      "environment": "default",
+      "inputPrice": 0.0,
+      "outputPrice": 0.0,
+      "totalPrice": 0.0,
+      "calculatedTotalCost": 0.0,
+      "latency": 0.001,
+      "projectId": "assistant",
+      "createdAt": "2026-12-12T07:57:31.548Z",
+      "updatedAt": "2026-12-12T07:57:31.568Z",
+      "unit": "TOKENS",
+      "promptTokens": 0,
+      "completionTokens": 0,
+      "totalTokens": 0,
+      "completionStartTime": null,
+      "model": null,
+      "version": null,
+      "statusMessage": null,
+      "promptId": null,
+      "promptName": null,
+      "promptVersion": null,
+      "modelId": null,
+      "calculatedInputCost": null,
+      "calculatedOutputCost": null,
+      "timeToFirstToken": null,
+      "usagePricingTierId": null,
+      "usagePricingTierName": null
+    }
+  ],
+  "scores": [],
+  "projectId": "assistant",
+  "bookmarked": false,
+  "createdAt": "2026-12-12T07:57:31.558Z",
+  "updatedAt": "2026-12-12T07:57:36.729Z",
+  "sessionId": null,
+  "release": null,
+  "version": null,
+  "userId": null,
+  "externalId": null
+}
