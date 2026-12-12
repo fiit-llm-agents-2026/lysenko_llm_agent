@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "aiogram>=3.33.0",
+    "deepagents==0.6.12",
     "fastapi>=0.165.0",
     "langchain>=1.4.3",
     "langchain-google-genai>=4.4.0",
