@@ -10,7 +10,7 @@ from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.checkpoint.postgres.aio import AsyncPostgresSaver
 from pydantic import BaseModel, Field
 
-from run import build_agent, build_store, new_trace_handler, trace_metadata
+from run import CATALOG_TOOLS, build_agent, build_store, new_trace_handler, trace_metadata
 
 DATA_DIR = Path(os.getenv("DATA_DIR", "."))
 STORE_PATH = DATA_DIR / "memory.db"
@@ -23,7 +23,7 @@ class ChatIn(BaseModel):
 def build_service_graph(checkpointer):
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     store = build_store("sqlite", str(STORE_PATH))
-    return build_agent(checkpointer, store=store)
+    return build_agent(checkpointer, store=store, course_tools=CATALOG_TOOLS)
 
 
 def flush_traces() -> None:

@@ -4,15 +4,17 @@ import sqlite3
 import sys
 import uuid
 from functools import cache
+from threading import Lock
 from typing import NotRequired
 
 from dotenv import load_dotenv
+from langfuse import get_client
 from langchain.agents import create_agent
 from langchain.agents.middleware import (AgentMiddleware, AgentState,
                                          HumanInTheLoopMiddleware, TodoListMiddleware, after_agent,
                                          dynamic_prompt)
 from langchain.chat_models import init_chat_model
-from langchain_core.messages import HumanMessage, RemoveMessage, SystemMessage
+from langchain_core.messages import HumanMessage, RemoveMessage, SystemMessage, ToolMessage
 from langchain_core.tools import tool
 from langchain_core.utils.function_calling import convert_to_openai_tool
 from langgraph.checkpoint.sqlite import SqliteSaver
@@ -51,6 +53,7 @@ SPEC_COURSES = {
               "time": "12:00", "room": "Room 214", "teacher": "M. Kuznetsova", "seats": 30},
 }
 ENROLLMENTS: dict[str, list[str]] = {}
+ENROLLMENT_LOCK = Lock()
 
 
 def _tags(course: dict) -> set[str]:
@@ -94,29 +97,49 @@ def spec_course_info(course_id: str) -> str:
 
 @tool(parse_docstring=True)
 def spec_course_enroll(course_id: str, student: str) -> str:
-    """Enroll the named student in one course.
+    """Enroll the named student in one course requested as /enroll <course_id> <student>.
 
     Args:
-        course_id: A course id from spec_course_find, for example 'sc-02'.
+        course_id: The course id supplied in the /enroll command, for example 'sc-02'.
         student: Name of the student to enroll.
     """
     key = course_id.strip().lower()
     course = SPEC_COURSES.get(key)
     if course is None:
         return f"No course {course_id!r}. Call spec_course_find first to get a valid id."
-    taken = ENROLLMENTS.setdefault(key, [])
-    if student in taken:
-        return f"{student} is already enrolled in {course['title']}."
-    if _free_seats(key) <= 0:
-        return f"{course['title']} is full. Suggest another course from spec_course_find."
-    taken.append(student)
-    return f"Enrolled {student} in {course['title']}. {_free_seats(key)} seats left."
+    with ENROLLMENT_LOCK:
+        taken = ENROLLMENTS.setdefault(key, [])
+        if student in taken:
+            return f"{student} is already enrolled in {course['title']}."
+        if _free_seats(key) <= 0:
+            return f"{course['title']} is full. Suggest another course from spec_course_find."
+        taken.append(student)
+        return f"Enrolled {student} in {course['title']}. {_free_seats(key)} seats left."
 
 
-TOOLS = [spec_course_find, spec_course_info, spec_course_enroll]
-GATED = {"spec_course_enroll": True}
-SYSTEM = ("You are the university special courses desk. Use the tools before answering; "
-          "course ids come from spec_course_find. Answer briefly.")
+CATALOG_TOOLS = [spec_course_find, spec_course_info]
+TOOLS = [*CATALOG_TOOLS, spec_course_enroll]
+
+
+def enrollment_requested(request) -> bool:
+    human = next((message for message in reversed(request.state["messages"])
+                  if isinstance(message, HumanMessage)), None)
+    if human is None or not isinstance(human.content, str) or len(human.content.splitlines()) != 1:
+        return False
+    fields = human.content.split(maxsplit=2)
+    if len(fields) != 3:
+        return False
+    command, course_id, student = fields
+    return (command == "/enroll" and course_id in SPEC_COURSES
+            and request.tool_call["args"] == {"course_id": course_id, "student": student.strip()})
+
+
+GATED = {
+    spec_course_enroll.name: {"allowed_decisions": ["approve", "reject", "edit"], "when": enrollment_requested}
+}
+SYSTEM = ("You are the university special courses desk. Use the tools before answering. "
+          "For lookups, course ids come from spec_course_find. For /enroll, pass the supplied id "
+          "and student directly to spec_course_enroll. Answer briefly.")
 PROMPT_NAME = "special-courses-desk"
 PROMPT_LABEL = "production"
 LANGFUSE_USER = os.getenv("LANGFUSE_USER_ID") or "sany1111"
@@ -193,6 +216,33 @@ class LogToolCall(AgentMiddleware):
 
 
 log_tool_call = LogToolCall()
+
+
+class EnrollmentGuard(AgentMiddleware):
+    def blocked(self, request) -> ToolMessage | None:
+        call = request.tool_call
+        if call["name"] != spec_course_enroll.name:
+            return None
+        if request.tool is None:
+            return ToolMessage(content="Enrollment is unavailable in this session.",
+                               tool_call_id=call["id"], status="error")
+        if enrollment_requested(request):
+            return None
+        content = ("Enrollment blocked. Ask the user to enter /enroll <course_id> <student>. "
+                   "Do not retry in this turn.")
+        if os.getenv("LANGFUSE_PUBLIC_KEY"):
+            with get_client().start_as_current_observation(
+                name="spec_course_enroll.blocked", as_type="tool",
+                input={"tool": call["name"]},
+            ) as span:
+                span.update(output={"decision": "blocked", "reason": "missing_matching_command"})
+        return ToolMessage(content=content, tool_call_id=call["id"], status="error")
+
+    def wrap_tool_call(self, request, handler):
+        return self.blocked(request) or handler(request)
+
+    async def awrap_tool_call(self, request, handler):
+        return self.blocked(request) or await handler(request)
 
 
 CATALOG_REMINDER = (
@@ -317,7 +367,7 @@ def build_agent(checkpointer=None, summarization: bool = True, store=None, appro
     prompt = [desk_prompt] if summarization or store is not None else []
     fold = [make_summarize(cheap_model())] if summarization else []
     guest = [patch_profile] if store is not None else []
-    guard = [HumanInTheLoopMiddleware(interrupt_on=approvals)] if approvals else []
+    guard = [HumanInTheLoopMiddleware(interrupt_on=approvals)] if approvals is not None else []
     harness_middleware = [TodoListMiddleware(), CatalogReminder()] if harness else []
     tools = list(TOOLS if course_tools is None else course_tools)
     if store is not None:
@@ -325,7 +375,8 @@ def build_agent(checkpointer=None, summarization: bool = True, store=None, appro
     return create_agent(model if model is not None else cheap_model(), tools,
                         system_prompt=system_prompt() if prompt_override is None else prompt_override,
                         checkpointer=checkpointer, store=store,
-                        middleware=[log_tool_call, *prompt, *fold, *guest, *guard, *harness_middleware])
+                        middleware=[*guard, EnrollmentGuard(), log_tool_call,
+                                    *prompt, *fold, *guest, *harness_middleware])
 
 
 def print_schemas() -> None:
@@ -404,7 +455,7 @@ if __name__ == "__main__":
     thread, user = option("--thread", "desk"), option("--user", "guest")
     store = build_store(option("--store", "sqlite"))
     agent = build_agent(sqlite_checkpointer(), store=store)
-    question = " ".join(args) or "What course can I take just to relax? Enroll me as Sasha."
+    question = " ".join(args) or "What course can I take just to relax?"
     callbacks = trace_callbacks()
     try:
         state = ask(agent, question, thread, callbacks, user)

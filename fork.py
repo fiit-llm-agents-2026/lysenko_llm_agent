@@ -15,11 +15,14 @@ def options() -> argparse.Namespace:
     parser.add_argument("--list", action="store_true", help="print checkpoint history and exit")
     parser.add_argument("--limit", type=int, default=20)
     parser.add_argument("--at", help="checkpoint id to fork from, full or last 8 characters")
-    parser.add_argument("--decision", choices=["approve", "edit", "reject"], default="approve")
+    parser.add_argument("--decision", choices=["approve", "edit", "reject"])
     parser.add_argument("--args", default="", help="JSON args for an edit decision")
     parser.add_argument("--reason", default="", help="reason for a reject decision")
     parser.add_argument("--no-trace", action="store_true")
-    return parser.parse_args()
+    args = parser.parse_args()
+    if not args.list and args.decision is None:
+        parser.error("--decision is required when replaying a checkpoint")
+    return args
 
 
 def short(config: dict) -> str:

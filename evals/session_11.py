@@ -22,7 +22,7 @@ COURSE_RUBRIC = (
     "or adds an incorrect item to a requested list, even if it also mentions the correct facts."
 )
 STRICT_PROMPT = (
-    "Search with one keyword or weekday before using course details or enrollment. "
+    "Search with one keyword or weekday before using course details. "
     "When asked about a schedule, include the requested day, time and room. "
     "When asked about availability, give the exact number of free seats. "
     "Include all matching course titles for a list. "
@@ -108,9 +108,8 @@ DATASET = [
              "agents, ai, chill, coding, cv, games, haskell, images, llm, math, relax."),
     ),
     scenario(
-        "enroll", "Please enroll Mira in LLM Agents.",
+        "enroll", "/enroll sc-02 Mira",
         "Mira is enrolled in LLM Agents.",
-        find("llm", "sc-02: LLM Agents"),
         ("spec_course_enroll", {"course_id": "sc-02", "student": "Mira"},
          "Enrolled Mira in LLM Agents. 24 seats left."),
     ),

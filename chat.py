@@ -6,7 +6,7 @@ import sys
 from langchain_core.messages import AIMessageChunk
 from langgraph.types import Command
 
-from run import (ENROLLMENTS, GATED, build_agent, build_store, new_trace_handler,
+from run import (CATALOG_TOOLS, ENROLLMENTS, GATED, build_agent, build_store, new_trace_handler,
                  sqlite_checkpointer, trace_metadata)
 
 
@@ -29,7 +29,7 @@ def options() -> argparse.Namespace:
     parser.add_argument("--thread", default="desk")
     parser.add_argument("--user", default="guest")
     parser.add_argument("--store", default="sqlite", choices=["sqlite", "memory", "none"])
-    parser.add_argument("--no-gate", action="store_true")
+    parser.add_argument("--no-gate", action="store_true", help="Disable enrollment and its approval prompts.")
     parser.add_argument("--no-trace", action="store_true")
     return parser.parse_args()
 
@@ -85,36 +85,9 @@ def review(payload) -> dict:
     request = payload[0].value
     decisions = []
     for action in request["action_requests"]:
-        config = next(c for c in request["review_configs"]
-                      if c["action_name"] == action["name"])
         print(f"\n[approval] {action['name']} {json.dumps(action['args'], ensure_ascii=False)}")
-        print(f"[allowed] {', '.join(config['allowed_decisions'])}")
-        choice = decide("approve / edit / reject / respond [a/e/r/s]: ").lower()
-        if choice in ("e", "edit"):
-            while True:
-                raw = decide("new args as JSON, empty keeps them: ")
-                if not raw:
-                    args = action["args"]
-                    break
-                try:
-                    args = json.loads(raw)
-                except json.JSONDecodeError:
-                    print("[error] not valid JSON, try again")
-                    continue
-                if not isinstance(args, dict):
-                    print("[error] args must be a JSON object, try again")
-                    continue
-                break
-            decisions.append({"type": "edit",
-                              "edited_action": {"name": action["name"], "args": args}})
-        elif choice in ("r", "reject"):
-            reason = decide("reason, empty means no reason: ")
-            decisions.append({"type": "reject", **({"message": reason} if reason else {})})
-        elif choice in ("s", "respond"):
-            message = decide("answer on behalf of the tool: ")
-            decisions.append({"type": "respond", "message": message})
-        else:
-            decisions.append({"type": "approve"})
+        choice = decide("approve / reject [a/r, default r]: ").lower()
+        decisions.append({"type": "approve" if choice in ("a", "approve") else "reject"})
     return {"decisions": decisions}
 
 
@@ -127,14 +100,18 @@ def main() -> None:
     agent = build_agent(
         sqlite_checkpointer(),
         store=None if ARGS.store == "none" else build_store(ARGS.store),
-        approvals=None if ARGS.no_gate else GATED,
+        approvals={} if ARGS.no_gate else GATED,
+        course_tools=CATALOG_TOOLS if ARGS.no_gate else None,
     )
     config = base_config(ARGS.thread, ARGS.user)
     try:
         snapshot = agent.get_state(config)
-        if snapshot.tasks and snapshot.tasks[0].interrupts:
+        pending = next((task.interrupts for task in snapshot.tasks if task.interrupts), None)
+        if pending:
+            if ARGS.no_gate:
+                raise SystemExit("This thread has a pending review. Omit --no-gate or choose another --thread.")
             print("[parked] a gate from an earlier process is waiting in the checkpointer")
-            resume(agent, snapshot.tasks[0].interrupts, config)
+            resume(agent, pending, config)
         while True:
             try:
                 text = ask("\nyou> ").strip()

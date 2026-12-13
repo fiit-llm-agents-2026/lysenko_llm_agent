@@ -1,0 +1,29 @@
+{
+  "id": "5dbcfd947c3f5d2d09c65f083826cb13",
+  "observations": [
+    {
+      "id": "f8ababf0b69c094f",
+      "parentObservationId": null,
+      "name": "session-15-test",
+      "type": "SPAN",
+      "startTime": "2026-12-13T08:26:59.056738+00:00",
+      "endTime": "2026-12-13T08:26:59.061519+00:00",
+      "model": null,
+      "usageDetails": {},
+      "input": null,
+      "output": null
+    },
+    {
+      "id": "dde0022cb97fcf63",
+      "parentObservationId": "f8ababf0b69c094f",
+      "name": "spec_course_enroll.blocked",
+      "type": "TOOL",
+      "startTime": "2026-12-13T08:26:59.060525+00:00",
+      "endTime": "2026-12-13T08:26:59.060645+00:00",
+      "model": null,
+      "usageDetails": {},
+      "input": "{\"tool\": \"spec_course_enroll\"}",
+      "output": "{\"decision\": \"blocked\", \"reason\": \"missing_matching_command\"}"
+    }
+  ]
+}
