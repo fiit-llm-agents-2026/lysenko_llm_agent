@@ -312,13 +312,16 @@ def sqlite_checkpointer(path: str = "assistant.db") -> SqliteSaver:
 
 
 def build_agent(checkpointer=None, summarization: bool = True, store=None, approvals=None,
-                *, model=None, prompt_override: str | None = None, harness: bool = False):
+                *, model=None, prompt_override: str | None = None, harness: bool = False,
+                course_tools=None):
     prompt = [desk_prompt] if summarization or store is not None else []
     fold = [make_summarize(cheap_model())] if summarization else []
     guest = [patch_profile] if store is not None else []
     guard = [HumanInTheLoopMiddleware(interrupt_on=approvals)] if approvals else []
     harness_middleware = [TodoListMiddleware(), CatalogReminder()] if harness else []
-    tools = TOOLS + (MEMORY_TOOLS if store is not None else [])
+    tools = list(TOOLS if course_tools is None else course_tools)
+    if store is not None:
+        tools.extend(MEMORY_TOOLS)
     return create_agent(model if model is not None else cheap_model(), tools,
                         system_prompt=system_prompt() if prompt_override is None else prompt_override,
                         checkpointer=checkpointer, store=store,

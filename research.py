@@ -198,7 +198,7 @@ def build_research(analyst_model, interview_model, report_model):
     return parent.compile(checkpointer=InMemorySaver(), name="research")
 
 
-def export_trace(spans, trace_id: str, expected_calls: int) -> dict:
+def export_trace(spans, trace_id: str, expected_calls: int | None = None) -> dict:
     observations = []
     for span in spans:
         if f"{span.context.trace_id:032x}" != trace_id:
@@ -217,9 +217,10 @@ def export_trace(spans, trace_id: str, expected_calls: int) -> dict:
             "input": attrs.get(prefix + "input"),
             "output": attrs.get(prefix + "output"),
         })
-    runs = [item for item in observations if item["type"] == "GENERATION"]
-    if len(runs) != expected_calls or any({"input", "output"} - item["usageDetails"].keys() for item in runs):
-        raise RuntimeError(f"Langfuse did not export {expected_calls} generations with usage for {trace_id}")
+    if expected_calls is not None:
+        runs = [item for item in observations if item["type"] == "GENERATION"]
+        if len(runs) != expected_calls or any({"input", "output"} - item["usageDetails"].keys() for item in runs):
+            raise RuntimeError(f"Langfuse did not export {expected_calls} generations with usage for {trace_id}")
     return {"id": trace_id, "observations": sorted(observations, key=lambda item: item["startTime"])}
 
 
